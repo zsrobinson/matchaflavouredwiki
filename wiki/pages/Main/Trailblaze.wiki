@@ -27,7 +27,7 @@ The path blocks are the pack's <code>#matcha:is_path</code> tag:<ref>{{Source|MF
 * [[Dirt Slab]]s
 
 === Durability and particles ===
-While the boost is active, each time the wearer moves to another block on the ground, the boots have a 4% chance to lose 1 durability.<ref>{{Source|MF_datapack/data/matcha/enchantment/traversal.json}}</ref> Walking on a path block kicks up dirt particles every 5 ticks.
+Trailblaze doesn't wear the boots down. While the boost is active, each time the wearer moves to another block on the ground there is a 4% chance of an item damage effect, but since {{Version|1.12.10}} its amount is 0.25, which the game rounds down to no damage at all.<ref>{{Source|MF_datapack/data/matcha/enchantment/traversal.json}}</ref><ref>{{Cite changelog|1.12.10|quote=Trailblazer and Soulspeed no longer take durability}}</ref> Walking on a path block kicks up dirt particles every 5 ticks.
 
 Trailblaze's anvil cost multiplier is 8, and its enchanting table cost is 10 plus 10 per level above the first.<ref>{{Source|MF_datapack/data/matcha/enchantment/traversal.json}}</ref>
 
@@ -42,6 +42,7 @@ Trailblaze's anvil cost multiplier is 8, and its enchanting table cost is 10 plu
 {{History line|1.12.2|Moved from the <code>main</code> to the <code>matcha</code> namespace, although the Prayer of St. Clement still gave the old enchantment.}}
 {{History line|1.12.3|The Prayer of St. Clement stores Trailblaze directly, so it no longer raises boots past level III.<ref>{{Source|MF_datapack/data/matcha/recipe/blessing/clement.json}}</ref>}}
 {{History line|1.12.6-alpha|2=Reworked for ''Minecraft'' 26.3. The speed boost now runs on a buffer that fills while walking on path blocks and runs out about a second after leaving them, so it carries over mixed paths and jumps. Boots now lose durability on any block while the boost is active, rather than only on path blocks. The anvil cost multiplier rose from 0 to 8, and the enchanting table cost from 1 plus 1 per level to 10 plus 10 per level.<ref>{{Source|MF_datapack/data/matcha/enchantment/traversal.json}}</ref>{{#tag:ref|The 1.12.3 alpha for 26.3 had a version of the enchantment with no speed boost, shown in the tooltip as "Soul Speed".|group=note}}}}
+{{History line|1.12.10|date=December 2, 2026|2=The boots no longer lose durability while the boost is active: the damage per step was lowered from 1 to 0.25, which rounds down to nothing.<ref>{{Source|MF_datapack/data/matcha/enchantment/traversal.json}}</ref>}}
 }}
 
 == See also ==

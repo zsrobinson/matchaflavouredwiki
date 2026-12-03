@@ -12,7 +12,7 @@
 An '''enderman''' in [[Matcha Flavoured]] always drops a {{ItemLink|Stable Void}} (the pack's name for the ender pearl) when killed by a player, so players don't need to farm endermen for pearls. Endermen can only pick up melons, pumpkins and TNT.
 
 == Spawning ==
-Endermen use the vanilla spawn lists, except that the pale garden spawns no monsters. In the Overworld, an enderman that appears where it can see the sky is removed at once, and after the [[Ender Dragon]] is killed it is also removed at Y=63 or above.<ref>{{Source|MF_datapack/data/matcha/function/mechanics/spawn_mechanic/check_mob_spawn.mcfunction}}</ref> See [[Spawning]] and [[Surface]]. Spawning in Hell and the End is unchanged.
+Endermen use the vanilla spawn lists, except that the pale garden spawns no monsters. In the Overworld, an enderman that appears where it can see the sky is removed at once, and while evil is banished from the [[surface]] (after a player picks up the [[Ender Dragon|dragon egg]]) it is also removed at Y=63 or above.<ref>{{Source|MF_datapack/data/matcha/function/mechanics/spawn_mechanic/check_mob_spawn.mcfunction}}</ref> See [[Spawning]] and [[Surface]]. Spawning in Hell and the End is unchanged.
 
 == Drops ==
 {{Data/Loot/minecraft/entities/enderman}}

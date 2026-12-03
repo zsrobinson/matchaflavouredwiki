@@ -14,7 +14,9 @@
 A '''zombie''' in [[Matcha Flavoured]] is a fast, fragile undead mob. On Normal and Hard it runs much faster than in vanilla ''Minecraft'' but has less health, filling the role of a "striker" alongside the slow, heavily armored [[husk]]. Zombies drop {{ItemLink|Tattered Leather}} instead of rotten flesh, and often {{ItemLink|Raw Estus}}.
 
 == Spawning ==
-Zombies spawn in almost every Overworld biome with weight 100 (vanilla uses 90 or 95), including deserts, where vanilla zombies are rare.<ref>{{Source|MF_datapack/data/minecraft/worldgen/biome/desert.json}}</ref> As undead, zombies are one of the few mobs that may appear under the open sky before the [[Ender Dragon]] is killed; after that they are removed if they appear on the [[surface]]. See [[Spawning]].
+Zombies spawn in almost every Overworld biome with weight 100 (vanilla uses 90 or 95), including deserts, where vanilla zombies are rare.<ref>{{Source|MF_datapack/data/minecraft/worldgen/biome/desert.json}}</ref> As undead, zombies are one of the few mobs that may appear under the open sky; while evil is banished from the [[surface]] (after a player picks up the [[Ender Dragon|dragon egg]]) they are removed if they appear there. See [[Spawning]].
+
+Since {{Version|1.12.10}}, each new zombie in the Overworld brings a [[husk]] with it: if no husk is within 70 blocks (45 while evil is banished), one is summoned at the zombie's position, on the surface or underground.<ref>{{Source|MF_datapack/data/matcha/function/mechanics/spawn_mechanic/check_mob_spawn.mcfunction}}</ref><ref>{{Source|MF_datapack/data/matcha/function/mechanics/spawn_mechanic/safe_surface.mcfunction}}</ref> See [[Spawning#Husks beside zombies]].
 
 Zombies also appear from [[spawner|spawners]] in monster rooms and [[Papal Outpost|papal outpost]] watchtowers. Those zombies drop nothing.
 
@@ -50,6 +52,7 @@ When a zombie first appears, the pack changes its attributes according to the [[
 {{History line|1.10|Difficulty support: zombies are fast on Normal (slower than before) and as fast as before on Hard, with less health. Baby zombies have less health. Raw Estus drop rate lowered from about 50% to about 33%. Undead wearing copper armor are immune to warding.}}
 {{History line|1.12.1-alpha|Obols no longer drop from undead mobs. Baby zombies, husks and drowned have 2 hearts on Easy.}}
 {{History line|1.12.2|Zombies from spawners drop nothing.}}
+{{History line|1.12.10|date=December 2, 2026|2=A husk is summoned beside a new zombie when no husk is within 70 blocks (45 while evil is banished).<ref>{{Cite changelog|1.12.10|quote=Husks now Spawn underground}}</ref>}}
 }}
 
 == Trivia ==

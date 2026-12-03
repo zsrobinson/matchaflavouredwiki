@@ -1,0 +1,30 @@
+{{Infobox auto}}
+
+'''Springy stroganoff''' is the meal of the shelf [[mushroom]], a variant of [[stroganoff]]. It heals {{Value|Springy Stroganoff|heals}} and gives {{EffectLink|Jump Boost}} {{Value|Springy Stroganoff|level|effect=Jump Boost}} for {{Value|Springy Stroganoff|duration|effect=Jump Boost}}, the strongest and longest Jump Boost of the shelf mushroom dishes.<ref>{{Source|MF_datapack/data/matcha/recipe/food/crafting/springy_stroganoff.json}}</ref>
+
+== Obtaining ==
+
+=== Crafting ===
+{{Recipes}}
+A raw {{MCW|Shelf Mushroom|shelf mushroom}}, a [[steak]], [[dough]], a [[Milk Bottle|milk bottle]] and a [[bowl]]: the [[stroganoff]] recipe with a shelf mushroom in place of the braised mushroom. Picking up a shelf mushroom unlocks the recipe.<ref>{{Source|MF_datapack/data/matcha/advancement/recipe_unlocks/shelf_mushroom.json}}</ref> As with the other stroganoffs except the warped one, the milk bottle's glass bottle isn't returned (see [[Known bugs]]).<ref>{{Source|MF_datapack/data/matcha/advancement/mechanics/glass_bottle_from_crafting.json}}</ref>
+
+== Usage ==
+
+=== Food ===
+Eating it takes {{Value|Springy Stroganoff|eat_time}}, heals {{Value|Springy Stroganoff|heals}} and gives Jump Boost {{Value|Springy Stroganoff|level|effect=Jump Boost}} for {{Value|Springy Stroganoff|duration|effect=Jump Boost|format=clock}}. The bowl is given back.
+
+== History ==
+{{History|
+{{History line|1.12.6-alpha|2=The language file names springy stroganoff, but nothing makes it yet.<ref>{{Source|MF_resourcepack/assets/minecraft/lang/en_us.json}}</ref>}}
+{{History line|1.12.10|date=December 2, 2026|2=Added springy stroganoff.<ref>{{Cite changelog|1.12.10|quote=Shelf Mushrooms are now an ingredient, and 3 new foods with it}}</ref>}}
+}}
+
+== See also ==
+* [[Stroganoff]]
+* [[Mushroom#Shelf mushroom]]
+
+== References ==
+{{Reflist}}
+
+{{Navbox food}}
+[[Category:Food]]

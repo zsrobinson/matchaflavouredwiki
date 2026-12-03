@@ -10,9 +10,10 @@ To write a real article, create `wiki/pages/Main/<Title>.wiki`, which replaces t
 
 ## Overview and meta (area: meta)
 Matcha Flavoured · Guide for new players · Progression · Installation · Changes from vanilla ·
-Renamed items · Removed features · Version history · Matcha Flavoured 0.2-alpha … Matcha Flavoured 1.12.4
+Renamed items · Removed features · Version history · Matcha Flavoured 0.2-alpha … Matcha Flavoured 1.12.10
 (one page per release: 0.2-alpha, 0.3-alpha, 0.4-alpha, 0.5-alpha, 0.6-alpha, 0.7-alpha, 1.0, 1.01,
-1.02, 1.03, 1.10, 1.11, 1.12, 1.12.1-alpha, 1.12.2) · Upcoming features · Credits ·
+1.02, 1.03, 1.10, 1.11, 1.12, 1.12.1-alpha, 1.12.2, 1.12.3, 1.12.4, 1.12.5, 1.12.6-alpha, 1.12.7-beta,
+1.12.8-beta, 1.12.9, 1.12.10) · Upcoming features · Credits ·
 Multiplayer · Updating items (the /trigger update_item system) · Tooltip (the symbol legend) ·
 Splash texts · Advancements ·
 Advancements/Tutorial, Advancements/Mechanics, Advancements/Hell, Advancements/End,
@@ -21,7 +22,7 @@ Matcha Flavoured Wiki:Contributing
 
 ## Survival, health and mobs (area: survival)
 Health · Hunger · Natural regeneration · Death · Crystal Heart · Difficulty · Spawning ·
-Mobs · Surface (safe surface after the dragon) · Wither effect · Freezing water · Sleeping ·
+Mobs · Surface (safe surface once the dragon egg is taken) · Wither effect · Freezing water · Sleeping ·
 Day and night · Moon · Darkness (the light/dimension changes) · Weather · Clay Fetish ·
 Bedrock Buster · Ender Dragon · Wither · Zombie · Husk · Drowned · Skeleton · Stray · Bogged ·
 Wither Skeleton · Creeper · Spider · Cave Spider · Silverfish · Enderman · Piglin ·
@@ -122,3 +123,8 @@ Cushion · Porkchop · Raw Poultry (Raw Chicken redirects to it) · Rabbit Stew 
 buried-structure maps; every map is its own item). Bulk Prismarine is now named Bulk Malachite.
 In 1.12.8-beta the Witch Hut, Desert Temple, Jungle Temple, Warm Ocean Ruin and (Archaeologist's) Mansion maps were renamed
 Swamp Hut, Desert Pyramid, Jungle Pyramid, Warm Ocean Ruins and Woodland Explorer Map; hand redirects at the first four old titles point to Explorer maps.
+
+## Added in 1.12.10 (items, area: food)
+Braised Shelf Mushrooms · Pickled Shelf Mushrooms · Shelf Mushroom Kombucha · Springy Stroganoff (the shelf mushroom
+dishes; Shelf Mushroom redirects to Mushroom#Shelf mushroom). Ramen (the leftover crafted ramen) and Rabbit Stew keep
+their pages as removed items.

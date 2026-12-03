@@ -1,6 +1,6 @@
 {{Vanilla|Mob|Mobs}}
 '''Mobs''' in [[Matcha Flavoured]] are the vanilla ''Minecraft'' mobs, with changes to where hostile mobs spawn, how strong they are on each [[difficulty]], and what they drop. The pack's changes follow a few rules:
-* '''Only the undead roam the surface.''' In the Overworld, common hostile mobs that aren't undead can't spawn under the open sky, and after the [[Ender Dragon]] is killed no common hostile mob can spawn under the open sky, or above sea level outside trial chambers and abbeys. See [[Spawning]] and [[Surface]].
+* '''Only the undead roam the surface.''' In the Overworld, common hostile mobs that aren't undead can't spawn under the open sky, and while evil is banished (after a player picks up the [[Ender Dragon|dragon egg]]) no common hostile mob can spawn under the open sky, or above sea level outside trial chambers and abbeys. See [[Spawning]] and [[Surface]].
 * '''Difficulty reshapes mobs.''' Zombies become fast strikers, husks slow tanks, and skeletons, creepers, cave spiders and silverfish lose health. See [[Difficulty]].
 * '''Killing is rewarded, farming isn't.''' Many drops are raised, and most hostile drops need a player kill. Zombies, husks, skeletons and spiders from the pack's [[spawner|spawners]] drop nothing, and the pack tries to stop hostile mobs dropping the equipment they spawn with, though a bug stops this from working reliably.
 * '''No rotten flesh.''' Zombie-type mobs drop {{ItemLink|Tattered Leather}} or {{ItemLink|Sturdy Leather}} instead, and most undead drop {{ItemLink|Raw Estus}} or {{ItemLink|Estus Ash}}.
@@ -11,13 +11,13 @@
 The pack's "mundane hostile" mobs are checked once when they appear, removed if they are somewhere they aren't allowed, and otherwise modified for the difficulty.<ref>{{Source|MF_datapack/data/matcha/tags/entity_type/mundane_hostiles.json}}</ref>
 
 {| class="wikitable sortable"
-! Mob !! Undead !! Can spawn under the open sky (before the dragon) !! Main changes
+! Mob !! Undead !! Can spawn under the open sky (before evil is banished) !! Main changes
 |-
 | [[Zombie]] || Yes || Yes || Fast and fragile on Normal and Hard; drops tattered leather and raw estus
 |-
-| [[Husk]] || Yes || Yes || Spawns in every biome; slow, armored tank on Normal and Hard; drops sturdy leather and raw estus
+| [[Husk]] || Yes || Yes || Spawns in every biome and beside new zombies, underground too; slow, armored tank on Normal and Hard; drops sturdy leather and raw estus
 |-
-| [[Drowned]] || Yes || Yes || Drops tattered leather and raw estus; stricter surface rule after the dragon
+| [[Drowned]] || Yes || Yes || Drops tattered leather and raw estus; stricter surface rule while evil is banished
 |-
 | Zombie villager || Yes || Yes || Drops tattered leather, raw estus or an obol; see [[Zombie#Zombie villagers]]
 |-
@@ -49,10 +49,10 @@ Other hostile mobs with changes:
 * [[Blaze]]: drops fire charges instead of blaze rods.
 * [[Phantom]]: doesn't spawn.
 * [[Wither]]: can only be summoned on the Overworld surface.
-* [[Ender Dragon]]: killing it makes the surface safe.
+* [[Ender Dragon]]: taking the egg it leaves makes the surface safe until the egg is put back.
 
 === Undead ===
-The undead ({{MCW|Undead|vanilla's <code>#minecraft:undead</code> tag}}) matter in the pack for two reasons: they are the only hostile mobs allowed to spawn under the open sky before the dragon is killed, and they are hurt by [[warding]].<ref>{{Source|MF_datapack/data/matcha/function/mechanics/spawn_mechanic/check_mob_spawn.mcfunction}}</ref> Undead mobs wearing a copper armor piece are immune to most warding. Most undead drop {{ItemLink|Raw Estus}} or {{ItemLink|Estus Ash}}; blazes, which aren't undead, no longer do.
+The undead ({{MCW|Undead|vanilla's <code>#minecraft:undead</code> tag}}) matter in the pack for two reasons: they are the only hostile mobs allowed to spawn under the open sky unless evil has been banished from the [[surface]], and they are hurt by [[warding]].<ref>{{Source|MF_datapack/data/matcha/function/mechanics/spawn_mechanic/check_mob_spawn.mcfunction}}</ref> Undead mobs wearing a copper armor piece are immune to most warding. Most undead drop {{ItemLink|Raw Estus}} or {{ItemLink|Estus Ash}}; blazes, which aren't undead, no longer do.
 
 == Other mobs with changed drops ==
 The pack also overrides the loot tables of these mobs:<ref>{{Source|MF_datapack/data/minecraft/loot_table/entities/elder_guardian.json}}</ref>
@@ -113,6 +113,9 @@ The exact tables are generated on each mob's page, or as <code>Template:Data/Loo
 
 Several vanilla drops also appear under the pack's names: creepers and ghasts drop {{ItemLink|Sulfur Chunk|sulfur chunks}} (gunpowder), phantoms drop {{ItemLink|Hepatizon Alloy}} (phantom membrane), and the Wither drops an {{ItemLink|Amalgamated Pith}} (nether star). See [[Renamed items]].
 
+== Tamed wolves ==
+Since {{Version|1.12.10}}, tamed {{MCW|Wolf|wolves}} also accept fruit and vegetables wherever vanilla accepts meat (healing and breeding): {{ItemLink|Apple|apples}}, {{ItemLink|Carrot|carrots}}, {{ItemLink|Golden Carrot|golden carrots}}, {{ItemLink|Sweet Berries|sweet berries}}, {{ItemLink|Baked Potato|baked potatoes}}, {{ItemLink|Baked Apple|baked apples}}, {{ItemLink|Baked Pumpkin|baked pumpkin}} and {{ItemLink|Sweet Berry Mash|sweet berry mash}}. The tag adds these item IDs to vanilla's meats, so any item built on the same ID counts.<ref>{{Source|MF_datapack/data/minecraft/tags/item/wolf_food.json}}</ref> [[Tomatoes]] were left out on purpose, since nightshades are toxic to dogs.<ref>{{Cite changelog|1.12.10|quote=Tomatoes were not added because they are toxic to dogs}}</ref>
+
 == History ==
 {{History|
 {{History line|0.4-alpha|Skeletons and zombies no longer drop their armor or weapons. Cave spiders fast with 2 hearts; creepers have 8 hearts.}}
@@ -123,7 +126,7 @@ Several vanilla drops also appear under the pack's names: creepers and ghasts dr
 {{History line|1.12.2|Mobs from spawners drop nothing.}}
 {{History line|1.12.4|Foxes drop nothing: their rewritten loot table can't be loaded.<ref>{{Source|MF_datapack/data/minecraft/loot_table/entities/fox.json|at=acec32328368f3985c45f8077732d92a664f3d13}}</ref>}}
 {{History line|1.12.5|Foxes drop raw flesh and their pelt again.<ref>{{Cite changelog|1.12.5|quote=Fox Pelts actually fixed}}</ref>}}
-{{History line|1.12.10|date=December 2, 2026|Ghasts drop ghast tears and sulfur chunks only when killed by a player.<ref>{{Source|MF_datapack/data/minecraft/loot_table/entities/ghast.json}}</ref><ref>{{Cite changelog|1.12.10|quote=Ghast no longer drop loot unless killed by players}}</ref>}}
+{{History line|1.12.10|date=December 2, 2026|Ghasts drop ghast tears and sulfur chunks only when killed by a player.<ref>{{Source|MF_datapack/data/minecraft/loot_table/entities/ghast.json}}</ref><ref>{{Cite changelog|1.12.10|quote=Ghast no longer drop loot unless killed by players}}</ref> A [[husk]] is summoned beside each new zombie when none is near, so husks also appear underground, and the safe surface depends on the dragon egg instead of the first dragon kill (see [[Surface]]).<ref>{{Source|MF_datapack/data/matcha/function/mechanics/spawn_mechanic/check_mob_spawn.mcfunction}}</ref> Tamed wolves eat fruit and vegetables.}}
 }}
 
 == Trivia ==

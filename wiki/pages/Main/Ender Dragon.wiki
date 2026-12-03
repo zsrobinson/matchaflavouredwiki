@@ -9,20 +9,20 @@
 |spawn=The End
 |drops={{ItemLink|Amalgamated Pith}} (first kill per player)
 }}
-The '''Ender Dragon''' in [[Matcha Flavoured]] is fought as in vanilla, but killing it changes the Overworld: evil is "banished from the surface", and from then on the common hostile mobs can no longer spawn above sea level or under the open sky. Each player's first kill also drops an {{ItemLink|Amalgamated Pith}}.
+The '''Ender Dragon''' in [[Matcha Flavoured]] is fought as in vanilla. Each player's first kill drops an {{ItemLink|Amalgamated Pith}}, and the dragon egg it leaves controls the Overworld's spawning: while a player has taken the egg, evil is "banished from the surface", and the common hostile mobs can no longer spawn above sea level or under the open sky.
 
 == Rewards ==
-The first time each player kills the dragon, they earn the challenge advancement '''Iconoclast''' ("Defile the Dead God's Dream"). The advancement's reward:<ref name="adv">{{Source|MF_datapack/data/matcha/advancement/end/kill_dragon.json}}</ref><ref name="rew">{{Source|MF_datapack/data/matcha/function/mechanics/first_dragon_killed_reward.mcfunction}}</ref>
+The first time each player kills the dragon, they earn the challenge advancement '''Iconoclast''' ("Defile the Dead God's Dream"). The advancement's reward:<ref name="adv">{{Source|MF_datapack/data/matcha/advancement/end/kill_dragon.json}}</ref><ref name="rew">{{Source|MF_datapack/data/matcha/function/mechanics/spawn_mechanic/first_dragon_killed_reward.mcfunction}}</ref>
 * drops an {{ItemLink|Amalgamated Pith}} at X=0, Y=100, Z=0 in the End, above the exit portal; the item never despawns;
-* tells every player "Evil has been banished from the surface.";
-* turns on the pack's safe-surface spawning for the whole world (see [[Surface]]);
 * gives 3 {{ItemLink|Obol|obols}}.
 
-The amalgamated pith is given once per player, so every player on a server can earn one by joining a dragon kill. The safe surface only needs to be turned on once.
+The amalgamated pith is given once per player, so every player on a server can earn one by joining a dragon kill. Up to 1.12.9 the advancement also banished evil from the surface; since {{Version|1.12.10}} that is done by the dragon egg.
 
-== Surface after the dragon ==
+== Dragon egg ==
 {{Main|Surface}}
-After the first kill, zombies, skeletons, creepers, spiders and the pack's other common hostile mobs are removed as soon as they appear in the Overworld if they can see the sky, or if they are at Y=63 or above outside trial chambers and abbeys. Caves below sea level keep their normal spawning.
+As in vanilla, the first kill leaves a {{MCW|Dragon Egg|dragon egg}} on top of the exit portal. When any player gets the egg into their inventory, every player is told "Evil has been banished from the surface." and the world switches to the pack's safe-surface spawning: zombies, skeletons, creepers, spiders and the pack's other common hostile mobs are removed as soon as they appear in the Overworld if they can see the sky, or if they are at Y=63 or above outside trial chambers and abbeys. Caves below sea level keep their normal spawning. The first time this happens in a world, the players in the End hear "Crete" as a victory song.<ref>{{Source|MF_datapack/data/matcha/function/mechanics/spawn_mechanic/banish_evil.mcfunction}}</ref>
+
+Placing the egg back on bedrock in the End, such as on the exit portal, plays the dragon's growl to every player and turns the normal spawning back on. The egg can be taken and returned any number of times.<ref>{{Source|MF_datapack/data/matcha/function/mechanics/spawn_mechanic/reinstate_evil.mcfunction}}</ref>
 
 == History ==
 {{History|
@@ -31,6 +31,7 @@ After the first kill, zombies, skeletons, creepers, spiders and the pack's other
 {{History line|1.10|Beating the Ender Dragon raises the difficulty.}}
 {{History line|1.12.1-alpha|Killing the dragon no longer changes the difficulty on Normal.}}
 {{History line|1.12.2|Fixed massive lag spikes after the dragon is killed.}}
+{{History line|1.12.10|date=December 2, 2026|2=Killing the dragon no longer banishes evil from the surface; picking up the dragon egg does, and placing it back on the exit portal undoes it.<ref>{{Cite changelog|1.12.10|quote=Picking up the dragon egg will banish evil instead of killing the dragon}}</ref>}}
 }}
 
 == Trivia ==

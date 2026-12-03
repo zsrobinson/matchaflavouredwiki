@@ -5,16 +5,17 @@
 * The water color of the End biomes is changed to <code>#a2b5dd</code>, as in most of the pack's biomes. See [[Biomes]].
 * [[End City]] chest loot is changed.
 * The [[Wither]] cannot be summoned in The End.
-* Killing the Ender Dragon for the first time grants an [[amalgamated pith]], and changes mob spawning on the overworld surface (see [[Surface]]).
+* Killing the Ender Dragon for the first time grants an [[amalgamated pith]]. Since {{Version|1.12.10}}, picking up the dragon egg stops common hostile mobs from spawning on the overworld surface, and using it on bedrock in The End brings them back (see [[Surface]]).<ref>{{Source|MF_datapack/data/matcha/advancement/mechanics/dragon_egg_obtained.json}}</ref><ref>{{Source|MF_datapack/data/matcha/advancement/mechanics/dragon_egg_on_nest.json}}</ref>
 
 {{Planned|source=README.md}}
-In the developer's plans, reaching The End will require visiting the main overworld structures, each of which gives a [[Sacred texts|sacred text]] that is traded for the map to the next.<ref>{{Source|README.md}}</ref>
+In the developer's plans, as the README stated them until {{Version|1.12.10}} removed the section, reaching The End will require visiting the main overworld structures, each of which gives a [[Sacred texts|sacred text]] that is traded for the map to the next.<ref>{{Source|README.md|at=cc550101404351ebc812b5fa89bbcaac74d4ca5e}}</ref>
 
 == History ==
 {{History
 |{{History line|0.5-alpha|Fixed a bug that caused a major performance crash in The End.}}
 {{History line|1.10|Withers can no longer be spawned in The End.}}
 {{History line|1.12.8-beta|date=October 23, 2026|Endermen spawn in the End again. Before, the End biome files kept their spawn list under a key the game does not read, so the End had no natural enderman spawns.<ref>{{Source|MF_datapack/data/minecraft/worldgen/biome/the_end.json}}</ref>}}
+{{History line|1.12.10|date=December 2, 2026|Killing the Ender Dragon no longer banishes monsters from the surface; picking up the dragon egg does, and using the egg on bedrock in the End undoes it.<ref>{{Source|MF_datapack/data/matcha/function/mechanics/spawn_mechanic/banish_evil.mcfunction}}</ref>}}
 }}
 
 == References ==

@@ -12,7 +12,7 @@
 A '''spider''' in [[Matcha Flavoured]] can't spawn under the open sky in the Overworld. On Normal and Hard, spiders jump much higher, take no fall damage, and leave cobwebs behind when they die.
 
 == Spawning ==
-Spiders use the vanilla biome spawn lists, but in the Overworld a spider that appears where it can see the sky is removed at once.<ref>{{Source|MF_datapack/data/matcha/function/mechanics/spawn_mechanic/check_mob_spawn.mcfunction}}</ref> They still spawn in caves and under leaves or overhangs. After the [[Ender Dragon]] is killed, they are also removed at Y=63 or above; see [[Surface]].
+Spiders use the vanilla biome spawn lists, but in the Overworld a spider that appears where it can see the sky is removed at once.<ref>{{Source|MF_datapack/data/matcha/function/mechanics/spawn_mechanic/check_mob_spawn.mcfunction}}</ref> They still spawn in caves and under leaves or overhangs. While evil is banished from the surface (after a player picks up the [[Ender Dragon|dragon egg]]), they are also removed at Y=63 or above; see [[Surface]].
 
 Spiders come from [[spawner|spawners]] in monster rooms and one [[Woodland Mansion|woodland mansion]] room; those spiders drop nothing.
 

@@ -20,6 +20,10 @@ In 1.12.2, the leggings found in [[village]] tannery chests were an older, invis
 === Armor ===
 They give {{Value|Sturdy Leather Leggings|armor}} armor with {{Value|Sturdy Leather Leggings|durability}} durability and 2 blocks of safe fall distance, twice what leather gives. Projectile Protection III comes on the item as an ordinary enchantment.
 
+They also carry the step height intrinsic, shown in the tooltip as {{G|Step height}} 1. While the wearer sprints (and isn't sneaking or swimming), it adds 0.5 blocks to their step height, enough to walk up a full block without jumping but not over a fence; walking, sneaking or taking the leggings off removes the bonus.<ref>{{Cite changelog|1.12.10|quote=This means you can't walk over fences anymore}}</ref><ref>{{Source|MF_datapack/data/matcha/enchantment/step_height.json}}</ref><ref>{{Source|MF_datapack/data/matcha/function/enchantment_effects/step_height/add_0.5.mcfunction}}</ref><ref>{{Source|MF_datapack/data/matcha/predicate/armour_enchants/step_height.json}}</ref> The number in the tooltip is the total step height the release notes give, not the bonus.<ref>{{Cite changelog|1.12.10|quote=The "Step Icon 1" number will still be 1, and will now represent the total step height, instead of the additional step height}}</ref>
+
+Leggings found in chests can carry a stronger version. Of the leggings a sturdy leather chest roll gives, 80% have the normal intrinsic, 15% have {{G|Step height}} 1.5 (+1 block, with a yellow name) and 5% have {{G|Step height}} 2 (+1.5 blocks, with an aqua name).<ref>{{Source|MF_datapack/data/matcha/loot_table/equipment/sturdy_leather/leggings_all_weighted.json}}</ref><ref>{{Source|MF_datapack/data/matcha/enchantment/step_height_1_5.json}}</ref><ref>{{Source|MF_datapack/data/matcha/enchantment/step_height_2.json}}</ref> The developer's notes say a step height above 1 has to be found in structures.<ref>{{Cite changelog|1.12.10|quote=If you want a step height total of >1m, you'll have to find them in structures}}</ref>
+
 === Repairing ===
 They can be repaired in an [[anvil]] with [[tattered leather]]. The pack resets repair costs to zero, so they can be repaired indefinitely; see [[Repairing]].
 
@@ -27,6 +31,7 @@ They can be repaired in an [[anvil]] with [[tattered leather]]. The pack resets 
 {{History|
 {{History line|0.4-alpha|Added.}}
 {{History line|1.12.2|Safe fall distance raised from 1 to 2 per piece, and the armor can be repaired with tattered leather.}}
+{{History line|1.12.10|date=December 2, 2026|2=Gained the step height intrinsic, moved from the [[Sturdy Leather Boots|boots]]: +0.5 blocks while sprinting instead of the boots' constant +1, so the wearer can no longer walk over fences. Leggings in chests can roll a stronger version (+1 or +1.5 blocks). The intrinsic is an enchantment instead of an attribute.<ref>{{Cite changelog|1.12.10|quote=Step Height Intrinsic has been changed from +1m to +0.5m}}</ref><ref>{{Cite changelog|1.12.10|quote=Step height intrinsic has been changed from a attribute modifier to a enchantment attribute modifier}}</ref>}}
 {{History line|1.12.10|date=December 2, 2026|Uncommon and rare leggings, with a step height of 1.5 and 2, can be found in shipwreck supply chests.<ref>{{Source|MF_datapack/data/matcha/loot_table/equipment/sturdy_leather/leggings_all_weighted.json}}</ref>}}
 }}
 

@@ -19,7 +19,7 @@ The pack stores each player's maximum health in a scoreboard and sets the player
 |-
 | Floor on Peaceful and Easy || {{Hp|20}} || Death never lowers maximum health below 10 hearts.
 |-
-| Floor on Normal and Hard || {{Hp|20}} down to {{Hp|6}} || The player's ''minimum hearts'', lowered by progression. See [[Death#Minimum hearts]].
+| Floor on Normal and Hard || {{Hp|20}} down to {{Hp|6}} || The player's ''minimum hearts'', lowered by progression; <code>/trigger undo_heartbreaker</code> raises it by 1 heart. See [[Death#Minimum hearts]].
 |}
 
 * Each [[death]] lowers maximum health by 1 heart (2 on Hard).
@@ -59,6 +59,7 @@ The hunger bar is hidden and refilled before the player would stop being able to
 {{History line|1.12.1-alpha|Maximum health can fall below 10 hearts on Normal and Hard. Hardcore-style heart textures added.}}
 {{History line|1.12.2|Minimum hearts tracked per player.}}
 {{History line|1.12.7-beta|Maximum health never falls below 10 hearts on Peaceful, as on Easy; before, Peaceful had no floor.<ref name="set" />}}
+{{History line|1.12.10|date=December 2, 2026|2=Added <code>/trigger undo_heartbreaker</code>, which raises the player's minimum hearts by 1.<ref>{{Source|MF_datapack/data/matcha/function/mechanics/heart_container/check_trigger.mcfunction}}</ref>}}
 }}
 
 == Trivia ==

@@ -47,6 +47,8 @@ Durations are the effect's duration at level I unless a level is given. Every di
 | {{ItemLink|Chorus Fruit}} || {{EffectLink|Levitation}} || {{ItemLink|Popped Chorus Fruit}} ({{Value|Popped Chorus Fruit|level|effect=Levitation}}, {{Value|Popped Chorus Fruit|duration|effect=Levitation|format=clock}}) || — || {{ItemLink|Chorus Mochi}} ({{Value|Chorus Mochi|level|effect=Levitation|format=roman}}, {{Value|Chorus Mochi|duration|effect=Levitation|format=clock}}) ||
 |-
 | {{ItemLink|Red Mushroom}} || {{EffectLink|Poison}} || {{ItemLink|Braised Toadstool}} ({{Value|Braised Toadstool|duration|effect=Poison|format=clock}}) || {{ItemLink|Pickled Toadstools}} (II, 1:00, splash) || {{ItemLink|Toadstool Stroganoff}} ({{Value|Toadstool Stroganoff|duration|effect=Poison|format=clock}}) ||
+|-
+| {{ItemLink|Shelf Mushroom}} || {{EffectLink|Jump Boost}} || {{ItemLink|Braised Shelf Mushrooms}} ({{Value|Braised Shelf Mushrooms|level|effect=Jump Boost}}, {{Value|Braised Shelf Mushrooms|duration|effect=Jump Boost|format=clock}}) || {{ItemLink|Pickled Shelf Mushrooms}} ({{Value|Pickled Shelf Mushrooms|level|effect=Jump Boost}}, {{Value|Pickled Shelf Mushrooms|duration|effect=Jump Boost|format=clock}}) || {{ItemLink|Springy Stroganoff}} ({{Value|Springy Stroganoff|level|effect=Jump Boost}}, {{Value|Springy Stroganoff|duration|effect=Jump Boost|format=clock}}) || {{ItemLink|Shelf Mushroom Kombucha}} (III, 5:00, splash)
 |}
 
 Two more ingredients with effects:
@@ -94,6 +96,7 @@ Unlike other dishes, the oven meals' effects are set per meal rather than by the
 {{History line|0.7-alpha|Glow berry, sweet berry, apple, pumpkin, chorus fruit and cocoa dishes now require the cooked ingredient (for example baked apples instead of apples).}}
 {{History line|1.12.1-alpha|Baked pumpkin's Resistance extended from 10 seconds to 30 seconds. Pad Thai's Night Vision extended from 5:00 to 10:00. [[Pickled Warped Fungus|Pickled warped fungus]] became throwable.}}
 {{History line|1.12.4|2=Fixed the intrinsics of smithed armor and tools not being applied (see [[Set bonus#Applying intrinsics after smithing|Set bonus]]). Food intrinsics were not affected.}}
+{{History line|1.12.10|date=December 2, 2026|2=The shelf mushroom became an intrinsic ingredient, with {{EffectLink|Jump Boost}}.<ref>{{Cite changelog|1.12.10|quote=Shelf Mushrooms are now an ingredient, and 3 new foods with it}}</ref>}}
 }}
 
 == Trivia ==

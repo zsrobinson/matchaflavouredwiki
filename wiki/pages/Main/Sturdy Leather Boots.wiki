@@ -16,7 +16,7 @@ In 1.12.2, the boots found in [[village]] tannery chests were an older, invisibl
 == Usage ==
 
 === Armor ===
-They give {{Value|Sturdy Leather Boots|armor}} armor with {{Value|Sturdy Leather Boots|durability}} durability and 2 blocks of safe fall distance, twice what leather gives. Projectile Protection II comes on the item as an ordinary enchantment. They also have Feather Falling II, the [[Trailblaze]] intrinsic, and 1 extra block of step height, which lets the wearer walk up full blocks without jumping.
+They give {{Value|Sturdy Leather Boots|armor}} armor with {{Value|Sturdy Leather Boots|durability}} durability and 2 blocks of safe fall distance, twice what leather gives. Projectile Protection II comes on the item as an ordinary enchantment. They also have Feather Falling II and the [[Trailblaze]] intrinsic. Until {{Version|1.12.10}} they also added 1 block of step height; that intrinsic is now on the [[Sturdy Leather Leggings|leggings]], at half the strength. Boots made before 1.12.10 keep the old bonus, because it is an attribute stored on the item itself.<ref>{{Source|MF_datapack/data/matcha/recipe/crafting/sturdy_leather_boots.json}}</ref>
 
 === Repairing ===
 They can be repaired in an [[anvil]] with [[tattered leather]]. The pack resets repair costs to zero, so they can be repaired indefinitely; see [[Repairing]].
@@ -25,6 +25,7 @@ They can be repaired in an [[anvil]] with [[tattered leather]]. The pack resets 
 {{History|
 {{History line|0.4-alpha|Added.}}
 {{History line|1.12.2|Safe fall distance raised from 1 to 2 per piece, and the armor can be repaired with tattered leather. Added the step height bonus. Feather Falling lowered from III to II, while the same update doubled what each level of Feather Falling protects, so level II now protects more than level III did.<ref>{{Source|MF_datapack/data/matcha/recipe/crafting/sturdy_leather_boots.json}}</ref><ref>{{Source|MF_datapack/data/minecraft/enchantment/feather_falling.json}}</ref>}}
+{{History line|1.12.10|date=December 2, 2026|2=The step height bonus (+1 block) was removed from the boots and moved to the [[Sturdy Leather Leggings|leggings]] as a weaker intrinsic.<ref>{{Cite changelog|1.12.10|quote=This intrinic was moved from the sturdy leather boots, to the pants}}</ref>}}
 }}
 
 == References ==

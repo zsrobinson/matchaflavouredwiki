@@ -12,9 +12,9 @@
 A '''drowned''' in [[Matcha Flavoured]] is a vanilla underwater zombie with new drops: {{ItemLink|Tattered Leather}} instead of rotten flesh and a chance of {{ItemLink|Raw Estus}}, with no copper. Once the [[Ender Dragon]] has been killed, drowned can only appear deep underwater, below sea level and out of sight of the sky.
 
 == Spawning ==
-Drowned use the vanilla spawn rules. As undead, they aren't removed from the open surface before the dragon is killed.
+Drowned use the vanilla spawn rules. As undead, they aren't removed from the open surface unless evil has been banished (by picking up the [[Ender Dragon|dragon egg]]).
 
-After the dragon is killed, a drowned is removed as soon as it appears if it can see the sky or is at Y=63 or above. Unlike other mobs, this applies inside trial chambers and abbeys too.<ref>{{Source|MF_datapack/data/matcha/predicate/drowned_surface_spawn.json}}</ref><ref>{{Source|MF_datapack/data/matcha/function/mechanics/spawn_mechanic/safe_surface.mcfunction}}</ref> See [[Surface]].
+While evil is banished, a drowned is removed as soon as it appears if it can see the sky or is at Y=63 or above. Unlike other mobs, this applies inside trial chambers and abbeys too.<ref>{{Source|MF_datapack/data/matcha/predicate/drowned_surface_spawn.json}}</ref><ref>{{Source|MF_datapack/data/matcha/function/mechanics/spawn_mechanic/safe_surface.mcfunction}}</ref> See [[Surface]].
 
 == Drops ==
 {{Data/Loot/minecraft/entities/drowned}}

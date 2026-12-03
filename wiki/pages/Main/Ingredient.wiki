@@ -7,7 +7,7 @@ An '''ingredient''' is an item used to make [[food]]. Matcha Flavoured divides t
 
 == Intrinsic ingredients ==
 {{Main|Intrinsic}}
-Each of these carries one effect, which cooking "awakens". Raw, most only heal a little, and pumpkins, cocoa beans, red mushrooms and the two fungi can't be eaten at all.
+Each of these carries one effect, which cooking "awakens". Raw, most only heal a little, and pumpkins, cocoa beans, red mushrooms, shelf mushrooms and the two fungi can't be eaten at all.
 {| class="wikitable sortable"
 ! Ingredient !! Intrinsic !! Main source
 |-
@@ -34,6 +34,8 @@ Each of these carries one effect, which cooking "awakens". Raw, most only heal a
 | {{ItemLink|Chorus Fruit}} || {{EffectLink|Levitation}} || [[The End]]
 |-
 | {{ItemLink|Red Mushroom}} || {{EffectLink|Poison}} || Dark places, swamps
+|-
+| {{ItemLink|Shelf Mushroom}} || {{EffectLink|Jump Boost}} || Swamp and [[poplar]] trees (since 1.12.10)
 |-
 | {{ItemLink|Crimson Fungus}} || {{EffectLink|Weakness}} || [[Hell]] (secret)
 |-

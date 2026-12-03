@@ -1,0 +1,32 @@
+{{Infobox auto}}
+
+'''Pickled shelf mushrooms''' are the preservation of the shelf [[mushroom]]. They heal {{Value|Pickled Shelf Mushrooms|heals}} and give {{EffectLink|Jump Boost}} {{Value|Pickled Shelf Mushrooms|level|effect=Jump Boost}} for {{Value|Pickled Shelf Mushrooms|duration|effect=Jump Boost}}.<ref>{{Source|MF_datapack/data/matcha/recipe/food/crafting/pickled_shelf_mushrooms.json}}</ref>
+
+== Obtaining ==
+
+=== Crafting ===
+{{Recipes}}
+A raw {{MCW|Shelf Mushroom|shelf mushroom}}, a brown mushroom and a [[Glass Bottle|glass bottle]]. Picking up a shelf mushroom unlocks the recipe.<ref>{{Source|MF_datapack/data/matcha/advancement/recipe_unlocks/shelf_mushroom.json}}</ref> Unlike most preserves, it uses the raw ingredient rather than the cooked one.
+
+== Usage ==
+
+=== Food ===
+Eating pickled shelf mushrooms takes {{Value|Pickled Shelf Mushrooms|eat_time}}, heals {{Value|Pickled Shelf Mushrooms|heals}} and gives Jump Boost {{Value|Pickled Shelf Mushrooms|level|effect=Jump Boost}} for {{Value|Pickled Shelf Mushrooms|duration|effect=Jump Boost|format=clock}}. They give the glass bottle back when eaten. Unlike [[Pickled Toadstools|pickled toadstools]] and the pickled fungi, they are eaten, not thrown.
+
+They are not among the preserves counted by ''Pickles & Jam'' and ''Doomsday Prepper''.<ref>{{Source|MF_datapack/data/matcha/advancement/tutorial/preserve_everything.json}}</ref>
+
+== History ==
+{{History|
+{{History line|1.12.6-alpha|2=The language file names pickled shelf mushrooms, but nothing makes them yet.<ref>{{Source|MF_resourcepack/assets/minecraft/lang/en_us.json}}</ref>}}
+{{History line|1.12.10|date=December 2, 2026|2=Added pickled shelf mushrooms.<ref>{{Cite changelog|1.12.10|quote=Shelf Mushrooms are now an ingredient, and 3 new foods with it}}</ref>}}
+}}
+
+== See also ==
+* [[Mushroom#Shelf mushroom]]
+* [[Shelf Mushroom Kombucha]]
+
+== References ==
+{{Reflist}}
+
+{{Navbox food}}
+[[Category:Food]]

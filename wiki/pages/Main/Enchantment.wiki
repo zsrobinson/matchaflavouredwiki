@@ -1,18 +1,21 @@
 {{Vanilla|Enchanting#Enchantments|Enchantment}}
 {{About|the list of enchantments|how enchantments are obtained and applied|Enchanting}}
-An '''enchantment''' is a modifier on a piece of equipment or a book. [[Matcha Flavoured]] keeps the vanilla enchantments, changes a few of them, and adds eight enchantments of its own. Enchantments come from crafted [[blessing]]s, [[Ofuda]], loot and some pre-enchanted equipment rather than from an enchanting table. See [[Enchanting]] for how the system works.
+An '''enchantment''' is a modifier on a piece of equipment or a book. [[Matcha Flavoured]] keeps the vanilla enchantments, changes a few of them, and adds eight enchantments of its own, besides the intrinsic ones. Enchantments come from crafted [[blessing]]s, [[Ofuda]], loot and some pre-enchanted equipment rather than from an enchanting table. See [[Enchanting]] for how the system works.
 
 The pack also uses enchantments for the fixed [[intrinsic]] effects of equipment ([[Warding]], [[Magic protection]], [[Cleanse]], [[Doom]] and the alloy intrinsics). Those have their own pages.
 
 == New enchantments ==
 {{Data/Enchantments/New
+|matcha:step_height=Step height intrinsic: +0.5 step height while sprinting (tooltip {{G|Step height}} 1)
+|matcha:step_height_1_5=Stronger step height intrinsic: +1 while sprinting
+|matcha:step_height_2=Strongest step height intrinsic: +1.5 while sprinting
 |matcha:anemos=Each attack fires a {{MCW|Wind Charge|wind charge}}, with a 0.5-second cooldown
 |matcha:bloodrage=Strength I and Resistance II while at 5 hearts or less
 |matcha:freezing_protection=Reduces freezing damage; any level prevents [[freezing water]] damage
 |matcha:reach=+2 block interaction range per level
 |matcha:riposte=Pushes the wielder backward after each hit
 |matcha:slaughter=+40 damage against livestock and slows nearby livestock
-|matcha:traversal=Speeds the wearer up on paths, gravel and mud bricks, and for about a second after leaving them; wears the boots down and kicks up dirt particles
+|matcha:traversal=Speeds the wearer up on paths, gravel and mud bricks, and for about a second after leaving them; kicks up dirt particles
 |matcha:zephyr=Sneaking gives Jump Boost VII; higher levels add Slow Falling and a charged updraft
 }}
 
@@ -23,12 +26,15 @@ Every vanilla enchantment is still in the game. The pack sets the anvil cost mul
 
 {{Data/Enchantments/Vanilla
 |minecraft:feather_falling=Fall damage reduction doubled
+|minecraft:soul_speed=No longer wears the boots down
 }}
 
 Blast Protection, Projectile Protection, Thorns, Sweeping Edge, Quick Charge and Curse of Vanishing have no blessing or trade. Apart from loot, four of them come only already applied to crafted gear: [[Sturdy leather armor|sturdy leather armor]] has Projectile Protection II–IV, [[Chainmail armor|chainmail armor]] has Thorns III, [[Steel equipment|steel armor]] has Blast Protection II–IV and the [[Shakudo Sword|shakudo sword]] has Sweeping Edge I. Quick Charge and Curse of Vanishing can only be found. Protection and Sharpness have no blessing: apart from loot, they come only from [[Ofuda]] and from [[Adamant equipment|adamant equipment]], which is smithed with Protection I or Sharpness I.<ref>{{Source|MF_datapack/data/matcha/recipe/crafting/sturdy_leather_boots.json}}</ref><ref>{{Source|MF_datapack/data/matcha/recipe/crafting/chainmail_chestplate.json}}</ref><ref>{{Source|MF_datapack/data/matcha/recipe/smithing/steel_chestplate.json}}</ref><ref>{{Source|MF_datapack/data/matcha/recipe/smithing/shakudo_sword.json}}</ref><ref>{{Source|MF_datapack/data/matcha/recipe/smithing/adamant_sword.json}}</ref>
 
 == Generated data ==
-The table below is generated from the pack's enchantment files. It also lists the intrinsic enchantments, whose names are the tooltip glyphs they show in game, and five enchantments left in the old <code>main</code> namespace. Those exist so that items from versions before {{Version|1.12.2}} can be converted: holding or wearing an item with a <code>main:</code> enchantment replaces it with the <code>matcha:</code> version, one level per tick. Until 1.12.2 they were also what five [[blessing]]s gave; see [[Blessing#Old enchantment ids]].<ref>{{Source|MF_datapack/data/main/README.txt}}</ref><ref>{{Source|MF_datapack/data/main/item_modifier/update_reach.json}}</ref>
+The table below is generated from the pack's enchantment files. It also lists the intrinsic enchantments, whose names are the tooltip glyphs they show in game, such as the three step height enchantments of [[Sturdy Leather Leggings|sturdy leather leggings]] ({{G|Step height}} 1, 1.5 and 2).<ref>{{Source|MF_datapack/data/matcha/enchantment/step_height.json}}</ref>
+
+Until {{Version|1.12.10}} the pack also kept five enchantments in the old <code>main</code> namespace (Anemos, Frost Protection, Reach, Trailblaze and Zephyr), so that items from versions before {{Version|1.12.2}} could be converted: holding or wearing an item with a <code>main:</code> enchantment replaced it with the <code>matcha:</code> version, one level per tick. Until 1.12.2 they were also what five [[blessing]]s gave; see [[Blessing#Old enchantment ids]]. 1.12.10 removed the <code>main</code> namespace with these enchantments and their conversion functions, so such old items are no longer converted.<ref>{{Source|MF_datapack/data/main/item_modifier/update_reach.json|at=cc550101404351ebc812b5fa89bbcaac74d4ca5e}}</ref><ref>{{Cite changelog|1.12.10|quote=Removed main/* namespace and the old functions that were in it}}</ref>
 
 {{Data/Enchantments}}
 
@@ -40,6 +46,7 @@ The table below is generated from the pack's enchantment files. It also lists th
 {{History line|1.12.2|Feather Falling's damage reduction doubled. [[Zephyr]] reworked into three levels. The pack's enchantments moved from the <code>main</code> to the <code>matcha</code> namespace.}}
 {{History line|1.12.3|The five blessings that gave old <code>main</code> enchantments give the <code>matcha</code> ones. [[Trailblaze]] lost its speed effect and its tooltip name became "Soul Speed". The enchantment files were converted to the 26.3 data format, which changes no other enchantment's effects.}}
 {{History line|1.12.6-alpha|[[Trailblaze]] has its speed boost and name back, now with a short buffer that keeps it for about a second after leaving a path. [[Zephyr]] III's updraft must be charged in one continuous sneak.}}
+{{History line|1.12.10|date=December 2, 2026|2=Added three step height enchantments, the step height intrinsic of [[Sturdy Leather Leggings|sturdy leather leggings]], which was an attribute of the boots before. [[Trailblaze]] and Soul Speed no longer wear boots down. The old <code>main</code> enchantments were removed.<ref>{{Source|MF_datapack/data/minecraft/enchantment/soul_speed.json}}</ref><ref>{{Cite changelog|1.12.10|quote=Trailblazer and Soulspeed no longer take durability}}</ref>}}
 }}
 
 == See also ==

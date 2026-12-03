@@ -1,5 +1,5 @@
 {{Main|Equipment}}
-'''Sturdy leather armor''' is a stronger leather set crafted from [[Sturdy Leather|sturdy leather]]. It has Projectile Protection, 2 safe fall distance per piece, and the boots add step height and [[Trailblaze]].
+'''Sturdy leather armor''' is a stronger leather set crafted from [[Sturdy Leather|sturdy leather]]. It has Projectile Protection, 2 safe fall distance per piece, the leggings add step height while sprinting, and the boots add [[Trailblaze]].
 
 == Obtaining ==
 The pieces are the [[Sturdy Leather Helmet|helmet]], [[Sturdy Leather Gambeson|gambeson]], [[Sturdy Leather Leggings|leggings]] and [[Sturdy Leather Boots|boots]]. They are repaired with tattered leather.
@@ -20,7 +20,7 @@ Values are the item's real attributes; where the hand-written tooltip differs, t
 {{History line|1.10|The gambeson's armor was raised from 4 to 5, equal to the golden chestplate.}}
 {{History line|1.12.2|Safe fall distance raised from 1 to 2 per piece, and the armor can be repaired with tattered leather. Added the step height intrinsic.}}
 {{History line|1.12.6-alpha|Village tannery chests no longer contain sturdy leather armor.<ref>{{Source|MF_datapack/data/minecraft/loot_table/chests/village/village_tannery.json}}</ref>}}
-{{History line|1.12.10|date=December 2, 2026|Shipwreck supply chests can give uncommon and rare sturdy leather leggings with more step height.<ref>{{Source|MF_datapack/data/matcha/loot_table/equipment/sturdy_leather/leggings_all_weighted.json}}</ref>}}
+{{History line|1.12.10|date=December 2, 2026|The step height intrinsic moved from the boots to the leggings and was halved, from +1 block at all times to +0.5 while sprinting.<ref>{{Cite changelog|1.12.10|quote=Step Height Intrinsic has been changed from +1m to +0.5m}}</ref> Shipwreck supply chests can give uncommon and rare sturdy leather leggings with more step height.<ref>{{Source|MF_datapack/data/matcha/loot_table/equipment/sturdy_leather/leggings_all_weighted.json}}</ref>}}
 }}
 
 == References ==

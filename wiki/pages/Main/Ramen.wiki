@@ -1,26 +1,32 @@
-{{Vanilla|Rabbit Stew}}
-{{Hatnote|For the plain rabbit stew, see [[Rabbit Stew]].}}
-
-{{Infobox auto}}
-
-'''Ramen''' is a leftover food from an earlier version of the pack, separate from [[Tonkotsu Ramen|tonkotsu ramen]]. Its crafting recipe still exists but is never unlocked. It gives {{EffectLink|Regeneration}} for {{Value|Ramen|duration|effect=Regeneration}} and doesn't use the pack's hidden healing.<ref>{{Source|MF_datapack/data/matcha/recipe/crafting/ramen.json}}</ref>
+{{Hatnote|For the oven meal, see [[Tonkotsu Ramen]]. For the plain rabbit stew, see [[Rabbit Stew]].}}
+{{Infobox
+|title=Ramen
+|type=Food (removed)
+|stackable=Yes (16)
+|effects={{EffectLink|Regeneration}} (0:30)
+|eat_time=1.6 seconds
+|base=<code>minecraft:rabbit_stew</code>
+}}
+'''Ramen''' was a leftover food from an earlier version of the pack, separate from [[Tonkotsu Ramen|tonkotsu ramen]]. Its crafting recipe was never unlocked, and it was removed in {{Version|1.12.10}}, so it can no longer be obtained.<ref>{{Source|MF_datapack/data/matcha/recipe/crafting/ramen.json|at=cc550101404351ebc812b5fa89bbcaac74d4ca5e}}</ref>
 
 == Obtaining ==
-
-=== Crafting ===
-{{Recipes}}
-A [[bowl]], a [[Glow Berry Mash|glow berry mash]] (the recipe asks for rotten flesh, which the pack renames), an [[egg]], a brown [[mushroom]] or raw porkchop and [[Dried Kelp|dried kelp]].
+Until its removal, ramen was a shapeless crafting recipe: a [[bowl]], a [[Glow Berry Mash|glow berry mash]] (the recipe asked for rotten flesh, which the pack renames), an [[egg]] of any color, a brown [[mushroom]] or raw porkchop and [[Dried Kelp|dried kelp]].<ref>{{Source|MF_datapack/data/matcha/recipe/crafting/ramen.json|at=cc550101404351ebc812b5fa89bbcaac74d4ca5e}}</ref> No advancement unlocked the recipe, so it never appeared in the recipe book.
 
 == Usage ==
+Ramen was a renamed rabbit stew that stacked to 16. It kept rabbit stew's vanilla food values, gave the bowl back, and gave {{EffectLink|Regeneration}} I for 30 seconds with its icon shown. It didn't use the pack's hidden healing.<ref>{{Source|MF_datapack/data/matcha/recipe/crafting/ramen.json|at=cc550101404351ebc812b5fa89bbcaac74d4ca5e}}</ref>
 
-=== Food ===
-Ramen is a renamed rabbit stew that stacks to 16. It keeps rabbit stew's vanilla food values and gives Regeneration {{Value|Ramen|level|effect=Regeneration}} for {{Value|Ramen|duration|effect=Regeneration|format=clock}}, with its icon shown.
+== History ==
+{{History|
+{{History line|1.12.10|date=December 2, 2026|2=Removed: the leftover crafting recipe was deleted.<ref>{{Source|MF_datapack/data/matcha/recipe/crafting/ramen.json|at=cc550101404351ebc812b5fa89bbcaac74d4ca5e}}</ref>}}
+}}
 
 == Trivia ==
-* The 1.10 changelog says bugged foods from earlier versions were removed, and the 1.12.1-alpha changelog removes outdated green curry and paneer makhani recipes, but this recipe remains.
+* The 1.10 changelog says bugged foods from earlier versions were removed, and the 1.12.1-alpha changelog removes outdated green curry and paneer makhani recipes, but this recipe stayed until 1.12.10.
+* The advancement for cooking tonkotsu ramen still shows a rabbit stew with the ramen model as its icon.<ref>{{Source|MF_datapack/data/matcha/advancement/tutorial/obtain_ramen.json}}</ref>
 
 == See also ==
 * [[Tonkotsu Ramen]]
+* [[Removed features]]
 
 == References ==
 {{Reflist}}

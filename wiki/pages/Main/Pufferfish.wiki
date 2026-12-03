@@ -27,7 +27,7 @@ The same tables are also rolled by the drops of {{MCW|Guardian|guardians}} and {
 
 == Usage ==
 === Food ===
-The pufferfish keeps the vanilla pufferfish's effects when eaten raw: {{EffectLink|Poison}} II for 1:00, {{EffectLink|Hunger}} III for 0:15 and {{EffectLink|Nausea}} for 0:15. It heals nothing. Cooking it into [[Cooked Pufferfish|cooked pufferfish]] removes the poison and adds [[Conduit Power]].
+The pufferfish keeps the vanilla pufferfish's effects when eaten raw: {{EffectLink|Poison}} II for 1:00, {{EffectLink|Hunger}} III for 0:15 and {{EffectLink|Nausea}} for 0:15. It heals nothing. Since {{Version|1.12.10}} the pack's [[Hunger#Hunger effect|Hunger effect]] reacts only to Hunger I, so this Hunger III doesn't stop the player healing; up to 1.12.9 it did on Normal and Hard.<ref>{{Source|MF_datapack/data/matcha/predicate/effects/has_hunger.json}}</ref> Cooking it into [[Cooked Pufferfish|cooked pufferfish]] removes the poison and adds [[Conduit Power]].
 
 === Cooking ===
 {{Cooking|station=Oven|Input=Pufferfish|Output=Cooked Pufferfish|note=5 s, 0.35 XP}} {{Cooking|station=Kindling|Input=Pufferfish|Output=Cooked Pufferfish|note=10 s, 0.35 XP}} {{Cooking|station=Mud Kiln|Input=Pufferfish|Output=Charred Fish|note=5 s, 0.35 XP}}
@@ -54,6 +54,7 @@ The [[Angler's Almanac]] has an entry for the pufferfish under Hot Saltwater (li
 {{History line|1.12.1-alpha|Added an Angler's Almanac entry and a catch sound.
 The item format changed; fish caught before this version can no longer be sold.}}
 {{History line|1.12.3|2=Fixed the Hot Saltwater Angler's Almanac entry, which couldn't be unlocked.<ref>{{Source|MF_datapack/data/matcha/advancement/anglers_almanac/saltwater/hot/pufferfish.json}}</ref>}}
+{{History line|1.12.10|date=December 2, 2026|2=Its Hunger III no longer stops healing.<ref>{{Source|MF_datapack/data/matcha/advancement/mechanics/has_hunger_effect.json}}</ref>}}
 }}
 
 == See also ==

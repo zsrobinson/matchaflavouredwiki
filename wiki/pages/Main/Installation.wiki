@@ -25,7 +25,7 @@ Place the datapack in the world's <code>datapacks</code> folder and have players
 * '''Gamerules''' such as keep inventory are set by the pack's first-load setup, which runs once, when the first player joins a new world. Since 1.12.3 the pack remembers that the rules were set, so they stay as the server owner changed them; in 1.12.2 they were set again whenever a new player joined or a player first joined after an update.<ref>{{Source|MF_datapack/data/matcha/function/setup/first_load.mcfunction}}</ref><ref>{{Source|MF_datapack/data/matcha/function/setup/update_this_player.mcfunction}}</ref> See [[Death#Keeping items]].
 
 == Updating ==
-Replace both the datapack and resource pack files. Seeing a name such as <code>item.kleispack.filler</code> means only the datapack was updated. Items from before 1.12.2 may need <code>/trigger update_item</code>. See [[Updating items]].
+Replace both the datapack and resource pack files. Seeing a name such as <code>item.kleispack.filler</code> means only the datapack was updated. Most of the pack's items update themselves; the <code>/trigger update_item</code> command for older items does nothing since 1.12.10. See [[Updating items]].<ref>{{Source|MF_datapack/data/matcha/function/timers/tick.mcfunction}}</ref>
 
 == Troubleshooting ==
 {| class="wikitable"

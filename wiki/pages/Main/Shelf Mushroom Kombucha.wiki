@@ -1,0 +1,35 @@
+{{Infobox auto|type=Throwable food}}
+
+'''Shelf mushroom kombucha''' is a throwable drink made from the shelf [[mushroom]]: a splash potion of {{EffectLink|Jump Boost}} III lasting 5 minutes.<ref>{{Source|MF_datapack/data/matcha/recipe/food/crafting/shelf_mushroom_kombucha.json}}</ref>
+
+== Obtaining ==
+
+=== Crafting ===
+{{Recipes}}
+A raw {{MCW|Shelf Mushroom|shelf mushroom}}, [[sugar]], a brown mushroom and a [[water bottle]] (any potion is accepted). The bottle isn't returned: it becomes the kombucha. Picking up a shelf mushroom unlocks the recipe.<ref>{{Source|MF_datapack/data/matcha/advancement/recipe_unlocks/shelf_mushroom.json}}</ref>
+
+== Usage ==
+
+=== Throwing ===
+It can't be drunk. Like a splash potion, it is thrown and applies Jump Boost III for up to 5:00 to every creature in the splash, at full duration for a direct hit and shorter further out. It heals nothing. The tooltip marks it as throwable, and unlike vanilla splash potions it stacks to 64.<ref>{{Source|MF_datapack/data/matcha/recipe/food/crafting/shelf_mushroom_kombucha.json}}</ref>
+
+== History ==
+{{History|
+{{History line|1.12.6-alpha|2=The language file names shelf mushroom kombucha, but nothing makes it yet.<ref>{{Source|MF_resourcepack/assets/minecraft/lang/en_us.json}}</ref>}}
+{{History line|1.12.10|date=December 2, 2026|2=Added shelf mushroom kombucha.<ref>{{Cite changelog|1.12.10|quote=Shelf Mushrooms are now an ingredient, and 3 new foods with it}}</ref>}}
+}}
+
+== Trivia ==
+* The release notes speak of "3 new foods" made with shelf mushrooms; the update adds four shelf mushroom items, three of which are eaten.<ref>{{Cite changelog|1.12.10|quote=Shelf Mushrooms are now an ingredient, and 3 new foods with it}}</ref>
+* The language file also names a "Sparkling Shelf Mushroom Kombucha" and a "Putrid Shelf Mushroom Kombucha", which no recipe or loot table makes.<ref>{{Source|MF_resourcepack/assets/minecraft/lang/en_us.json}}</ref>
+
+== See also ==
+* [[Sparkling Mead]]
+* [[Pickled Shelf Mushrooms]]
+* [[Mushroom#Shelf mushroom]]
+
+== References ==
+{{Reflist}}
+
+{{Navbox food}}
+[[Category:Food]]

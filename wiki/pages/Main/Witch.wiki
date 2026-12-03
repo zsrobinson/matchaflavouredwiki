@@ -12,7 +12,7 @@
 A '''witch''' in [[Matcha Flavoured]] is a reliable source of {{ItemLink|Estus Ash}}, dropping 4–8 when killed by a player. Like other non-undead mobs, witches can't spawn under the open sky in the Overworld.
 
 == Spawning ==
-Witches use the vanilla spawn lists, except that the pale garden spawns no monsters. A witch that appears in the Overworld where it can see the sky is removed at once, and after the [[Ender Dragon]] is killed it is also removed at Y=63 or above.<ref>{{Source|MF_datapack/data/matcha/function/mechanics/spawn_mechanic/check_mob_spawn.mcfunction}}</ref> See [[Spawning]].
+Witches use the vanilla spawn lists, except that the pale garden spawns no monsters. A witch that appears in the Overworld where it can see the sky is removed at once, and while evil is banished from the [[surface]] (after a player picks up the [[Ender Dragon|dragon egg]]) it is also removed at Y=63 or above.<ref>{{Source|MF_datapack/data/matcha/function/mechanics/spawn_mechanic/check_mob_spawn.mcfunction}}</ref> See [[Spawning]].
 
 == Drops ==
 {{Data/Loot/minecraft/entities/witch}}

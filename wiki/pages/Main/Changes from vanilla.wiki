@@ -1,8 +1,8 @@
 {{See also|Renamed items|Removed features}}
-This page summarizes every area in which [[Matcha Flavoured]] changes vanilla ''Minecraft: Java Edition'' 26.3 (the version of {{Version|1.12.9}}), with links to the detailed articles. Renamed items are listed on [[Renamed items]], removed features on [[Removed features]], and known problems in the pack on [[Known bugs]].
+This page summarizes every area in which [[Matcha Flavoured]] changes vanilla ''Minecraft: Java Edition'' 26.3 (the version of {{Version|1.12.10}}), with links to the detailed articles. Renamed items are listed on [[Renamed items]], removed features on [[Removed features]], and known problems in the pack on [[Known bugs]].
 
 == Health, death and survival ==
-* '''[[Hunger]]''' is effectively removed: the hunger bar is hidden and the food level is refilled before it reaches the sprinting threshold, so sprinting is never limited and nobody starves. The Hunger effect instead stops healing while it lasts (on Normal and Hard).
+* '''[[Hunger]]''' is effectively removed: the hunger bar is hidden and the food level is held at about half, refilled before it reaches the sprinting threshold, so sprinting is never limited and nobody starves. The Hunger I effect instead stops healing while it lasts (on Normal and Hard).
 * '''[[Natural regeneration]]''' is off. Health is restored by eating [[food]], by picking up [[Raw Estus|raw Estus]], by [[Crystal Heart|crystal hearts]], near a [[Warding Stone|warding stone]] and by some equipment such as [[Shakudo equipment|shakudo]].
 * '''[[Death]]''' keeps the inventory and experience but permanently removes 1 heart of maximum health (2 on Hard). On Peaceful and Easy, maximum health never falls below 10 hearts; on Normal and Hard it falls to a per-player minimum that drops by a heart at each of seven progression milestones. See [[Death#Minimum hearts]].
 * '''[[Health]]''' starts at 10 hearts and can be raised to 30 hearts with crystal hearts.
@@ -16,12 +16,13 @@ This page summarizes every area in which [[Matcha Flavoured]] changes vanilla ''
 
 == Mobs and spawning ==
 * In the Overworld, only [[undead]] mobs can spawn under the open sky; [[creeper]]s, [[spider]]s and other hostile mobs are removed there. See [[Spawning]].
-* After the [[Ender Dragon]] is first killed, no common hostile mob can spawn under the open sky or at Y=63 or above in the Overworld. See [[Surface]].
-* [[Husk]]s spawn in every Overworld biome that has monsters. On Normal and Hard, [[zombie]]s are fast and fragile and husks are slow, armored tanks; [[skeleton]]s, creepers, [[Cave Spider|cave spiders]] and [[silverfish]] have less health, and [[spider]]s take no fall damage. See [[Difficulty#Mob modifications]].
+* Once a player picks up the [[Ender Dragon]]'s egg, no common hostile mob can spawn under the open sky or at Y=63 or above in the Overworld; using the egg on bedrock in the End brings them back. See [[Surface]].
+* [[Husk]]s spawn in every Overworld biome that has monsters, and a zombie that spawns with no husk nearby brings one with it, underground too. On Normal and Hard, [[zombie]]s are fast and fragile and husks are slow, armored tanks; [[skeleton]]s, creepers, [[Cave Spider|cave spiders]] and [[silverfish]] have less health, and [[spider]]s take no fall damage. See [[Difficulty#Mob modifications]].
 * {{MCW|Phantom}}s never spawn, and pillager patrols only start after 5 of the pack's longer days.
 * Zombie-type mobs drop [[Tattered Leather|tattered leather]] or [[Sturdy Leather|sturdy leather]] instead of rotten flesh, and most undead drop [[Raw Estus|raw Estus]] or [[Estus Ash|Estus ash]]. Hostile mobs don't drop the equipment they spawn with, and zombies, husks, skeletons and spiders from [[spawner]]s drop nothing. See [[Mobs]].
 * [[Enderman|Endermen]] killed by a player always drop a [[Stable Void|stable void]], and can only pick up melons, pumpkins and [[TNT]]. [[Blaze]]s drop fire charges instead of blaze rods.
 * [[Spawner]]s drop [[pith]] when broken; so do some strong mobs.
+* Tamed {{MCW|Wolf|dogs}} also eat fruit and vegetables: apples, carrots, golden carrots, sweet berries, baked potatoes and the pack's [[Baked Apple|baked apples]], [[Baked Pumpkin|baked pumpkin]] and [[Sweet Berry Mash|sweet berry mash]].
 * The [[Wither]] can only be summoned on the Overworld surface; one built anywhere else is removed and its three wither skeleton skulls are given back.
 
 == Food and cooking ==
@@ -74,13 +75,14 @@ This page summarizes every area in which [[Matcha Flavoured]] changes vanilla ''
 * Renamed and retextured blocks such as [[Limestone|limestone]] (stone), [[Malachite|malachite]] (prismarine, crafted from copper), [[Hellbricks|hellbricks]], [[Phosphor lamps|phosphor lamps]] (froglights) and [[Brown Sandstone|brown sandstone]]; resource-pack [[Vertical slabs|vertical slabs]] and [[Large bricks|large bricks]].
 * [[Sack]]s (shulker boxes) are crafted from sturdy leather and a chest.
 * Redstone is [[Electric Wire|electric wire]], crafted from copper ingots.
+* [[Bucket]]s and saddles are made with copper instead of iron, and [[scaffolding]] can be made from sticks as well as bamboo.
 * Small flowers and some plants can be cloned with bone meal and a water bottle.
 * Many blocks drop differently: leaves drop no saplings or sticks, grass needs a hoe, and gravel drops dirt and flint. See [[Blocks#Drop changes]].
 
 == Other ==
 * The vanilla advancements are replaced by the pack's own tree, which teaches progression and rewards obols, crystal hearts and minimum-heart milestones. See [[Advancements]].
-* Items from older versions of the pack can be refreshed with <code>/trigger update_item</code>. See [[Updating items]].
-* Many textures are redrawn, with a custom title screen and splash texts.
+* Items from older versions of the pack mostly update themselves when the inventory changes. See [[Updating items]].
+* Many textures are redrawn, with a custom title screen and splash texts. Since {{Version|1.12.10}} sunflowers carry several flower heads, in one of three arrangements picked at random for each plant.
 
 {{Navbox meta}}
 [[Category:Lists]]

@@ -80,6 +80,9 @@ Each time the minimum drops, the player receives a red flavor message. On Normal
 
 The minimum never goes below 3 hearts ({{Hp|6}}).<ref name="dec" />
 
+==== Undoing a lowered minimum ====
+Since {{Version|1.12.10}}, any player can run <code>/trigger undo_heartbreaker</code>, without cheats, to raise their own minimum by 1 heart. It is meant for when a bug lowered the minimum twice, such as getting the "Minimum Hearts" message twice for one milestone.<ref>{{Cite changelog|1.12.10|quote=Added '/trigger undo_heartbreaker', which will revert the "Minimum Hearts is now set to x" and increment it by 1}}</ref> The command adds 2 hearts and then lowers the minimum again the usual way, so the player sees the flavor message (and, on Normal and Hard, the "Minimum Hearts" message) for the new minimum, one heart higher (none when it reaches 10 hearts). It does nothing once the minimum is 10 hearts. It changes only the floor: maximum health is raised to it the next time the pack sets it, at the player's next death or crystal heart. The trigger is enabled for every player when the world loads and when they join, and again after each use.<ref>{{Source|MF_datapack/data/matcha/function/mechanics/heart_container/check_trigger.mcfunction}}</ref><ref>{{Source|MF_datapack/data/matcha/function/setup/player_joined.mcfunction}}</ref><ref>{{Source|MF_datapack/data/matcha/function/timers/tick.mcfunction}}</ref>
+
 On '''Normal''', when a player's minimum drops below 6 hearts (their fifth milestone), the world's difficulty is raised to Hard and every player is told "Game is now set to '''Hard'''". This affects the whole world, not just that player, and it can be set back in the world settings.<ref>{{Source|MF_datapack/data/matcha/function/mechanics/difficulty_scaling/increase_difficulty.mcfunction}}</ref>
 
 The minimum is tracked per player, so one player's progress doesn't lower anyone else's floor. Since 1.12.6-alpha, updating the pack keeps a player's minimum and the milestones they have earned.<ref>{{Source|MF_datapack/data/matcha/function/setup/update_this_player.mcfunction}}</ref> Up to 1.12.5, a player joining on a newer version had their minimum reset to 10 hearts and some milestones revoked, so they could lower it again by re-earning them. See [[Advancements#Revocation on update]].
@@ -118,6 +121,7 @@ The difficulty the pack uses is read when the world loads, so after changing dif
 {{History line|1.12.3|2=Brazier, The Stalwart Metal and The Resilient Mineral are no longer revoked when the pack is updated.<ref>{{Source|MF_datapack/data/matcha/function/setup/update_this_player.mcfunction}}</ref>}}
 {{History line|1.12.6-alpha|Updating the pack no longer resets the minimum to 10 hearts or revokes the milestones.<ref>{{Source|MF_datapack/data/matcha/function/setup/update_this_player.mcfunction|at=fe225857ed8af507b7f5755f4d41678f6862b1bd}}</ref>}}
 {{History line|1.12.7-beta|Peaceful follows the Easy rules: maximum health never falls below 10 hearts, and lowering the minimum prints no "Minimum Hearts" message. Before, Peaceful had no floor at all.<ref name="setmax" /><ref name="dec" />}}
+{{History line|1.12.10|date=December 2, 2026|2=Added <code>/trigger undo_heartbreaker</code>, which raises the player's minimum hearts by 1.<ref>{{Source|MF_datapack/data/matcha/function/mechanics/heart_container/check_trigger.mcfunction}}</ref>}}
 }}
 
 == Trivia ==
