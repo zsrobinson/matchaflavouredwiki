@@ -17,7 +17,8 @@ The warding stone is used like a spawn egg: using it on a block places the stone
 === Placement ===
 The item summons a small, invisible, invulnerable {{MCW|Armor Stand|armor stand}} tagged <code>WardingStone</code>.<ref>{{Source|MF_datapack/data/matcha/recipe/crafting/warding_stone.json}}</ref> On the next tick the pack sets it up:<ref>{{Source|MF_datapack/data/matcha/function/mechanics/warding_stone/setup.mcfunction}}</ref>
 * If it was placed inside a [[Trial Chambers|trial chamber]] or an [[Abbey]] (the structure <code>minecraft:abbey_overgrown</code>), it is '''forbidden''': a primed [[TNT]] with no fuse is summoned at its position and explodes immediately, and the stone is destroyed.<ref>{{Source|MF_datapack/data/matcha/function/mechanics/warding_stone/forbidden.mcfunction}}</ref><ref>{{Source|MF_datapack/data/matcha/predicate/in_dungeon.json}}</ref>
-* Otherwise a quiet [[Wither]] spawn sound plays, soul particles appear, and a {{MCW|Lodestone|lodestone}} block is placed where the stone stands.
+* If the block space where the stone stands holds anything other than air, water, snow layers, leaf litter, short or tall grass, short or tall dry grass or sculk veins, the placement is '''invalid''': the stone is removed and drops as a warding stone item, so a stone used on a slab, a stair or any other block that isn't a full cube is given back instead of replacing it.<ref>{{Source|MF_datapack/data/matcha/function/mechanics/warding_stone/invalid.mcfunction}}</ref><ref>{{Source|MF_datapack/data/matcha/tags/block/warding_stone_placeable.json}}</ref><ref>{{Source|MF_datapack/data/matcha/loot_table/misc/warding_stone.json}}</ref>
+* Otherwise a {{MCW|Lodestone|lodestone}} block is placed where the stone stands, replacing the grass, snow or water there, a quiet [[Wither]] spawn sound plays and soul particles appear.
 
 While active the stone gives off a constant stream of soul fire flames.<ref>{{Source|MF_datapack/data/matcha/function/mechanics/warding_stone/tick.mcfunction}}</ref>
 
@@ -45,8 +46,9 @@ The warding stone uses its own list of targets, which differs from the one used 
 * [[Skeleton]], [[Stray]], [[Bogged]], [[Wither Skeleton]], {{MCW|Parched}}
 * [[Phantom]]
 * {{MCW|Pillager}}
+* {{MCW|Ghast}} (since {{Version|1.12.10}})
 Unlike a player's warding, the stone:
-* slows and damages husks,
+* slows and damages husks, and slows ghasts as well as damaging them,
 * also attacks pillagers,
 * ignores copper armor completely, so copper-wearing mobs are damaged normally,
 * damages the Wither but does not slow it.
@@ -70,6 +72,7 @@ The zombie nautilus was removed from the targets.
 Summoning items, including warding stones, can no longer be used on spawners.
 The warding stone code was reworked by the contributor Hashiru.}}
 {{History line|1.12.2|The particles were updated to match the new warding particles.}}
+{{History line|1.12.10|date=December 2, 2026|2=A warding stone used where its lodestone would replace a block other than air, water, snow, leaf litter, grass, dry grass or sculk veins (a slab or another block that isn't a full cube) is given back instead; before, the lodestone replaced and deleted that block.<ref>{{Source|MF_datapack/data/matcha/function/mechanics/warding_stone/setup.mcfunction}}</ref><ref>{{Cite changelog|1.12.10|quote=Warding stones can no longer be placed on (and therefore delete) non-full blocks}}</ref> Ghasts were added to the targets.<ref>{{Source|MF_datapack/data/matcha/tags/entity_type/warding_stone_targets.json}}</ref>}}
 }}
 
 == Trivia ==

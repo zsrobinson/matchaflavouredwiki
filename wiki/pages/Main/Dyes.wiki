@@ -16,8 +16,12 @@ The table lists every dye recipe that differs from vanilla. Dyes not listed are 
 | 1 ink sac → 1; 1 wither rose → 1
 |-
 | Green dye
-| Cactus in a [[Mud Kiln|mud kiln]] ({{Value|Green Dye|cook_time|station=Mud Kiln}}) or [[Blast Furnace|blast furnace]] ({{Value|Green Dye|cook_time|station=Blast Furnace}}) → 1<ref>{{Source|MF_datapack/data/matcha/recipe/kiln/green_dye.json}}</ref><br />[[Glass Bottle#Water bottle|Water bottle]] + raw copper + [[Sulfur Chunk|sulfur chunk]] → 2 (the bottle is returned)<ref>{{Source|MF_datapack/data/matcha/recipe/crafting/green_dye_from_patina.json}}</ref>
+| Cactus in a [[Mud Kiln|mud kiln]] ({{Value|Green Dye|cook_time|station=Mud Kiln}}) or [[Blast Furnace|blast furnace]] ({{Value|Green Dye|cook_time|station=Blast Furnace}}) → 1<ref>{{Source|MF_datapack/data/matcha/recipe/kiln/green_dye.json}}</ref><br />[[Glass Bottle#Water bottle|Water bottle]] + raw copper + [[Sulfur Chunk|sulfur chunk]] → 2 (the bottle is returned)<ref>{{Source|MF_datapack/data/matcha/recipe/crafting/green_dye_from_patina.json}}</ref><br />Yellow dye + blue dye → 2<ref>{{Source|MF_datapack/data/matcha/recipe/crafting/green_dye_from_yellow_blue.json}}</ref>
 | Cactus in a furnace
+|-
+| Brown dye
+| Orange dye + black dye → 2, besides the vanilla cocoa bean recipe<ref>{{Source|MF_datapack/data/matcha/recipe/crafting/brown_dye_from_orange_black.json}}</ref>
+| —
 |-
 | Red dye
 | 2 [[tomatoes]] → 2<ref>{{Source|MF_datapack/data/matcha/recipe/crafting/red_dye_from_tomato.json}}</ref><br />1 [[Crimson Fungus|crimson fungus]] → 2<ref>{{Source|MF_datapack/data/matcha/recipe/crafting/red_dye_from_crimson_fungus.json}}</ref>
@@ -36,6 +40,7 @@ The table lists every dye recipe that differs from vanilla. Dyes not listed are 
 | 1 peony → 2 pink dye
 |}
 The vanilla recipes in the last column are blocked in the datapack's <code>pack.mcmeta</code>.<ref>{{Source|MF_datapack/pack.mcmeta}}</ref>
+Picking up either dye of a mix unlocks the mixed green or brown dye recipe.<ref>{{Source|MF_datapack/data/matcha/advancement/recipe_unlocks/green_dye_from_yellow_blue.json}}</ref><ref>{{Source|MF_datapack/data/matcha/advancement/recipe_unlocks/brown_dye_from_orange_black.json}}</ref>
 
 Because many flowers can be cloned with a water bottle and bone meal (see [[Hyacinth#Cloning]]), flower dyes are also renewable in bulk.
 
@@ -52,6 +57,7 @@ Dyes are used as in vanilla. In the pack's own recipes:
 {{History line|1.02|Picking up lapis lazuli unlocks the blue dye recipe.}}
 {{History line|1.10|The black dye recipe unlocks properly.}}
 {{History line|1.12.1-alpha|The black dye recipe was changed, and ink sacs and wither roses give more dye.}}
+{{History line|1.12.10|date=December 2, 2026|2=Green dye can be mixed from yellow and blue dye, and brown dye from orange and black dye.<ref>{{Cite changelog|1.12.10|quote=Brown Dye and Green Dye are now craftable via other dyes (Kadincool)}}</ref>}}
 }}
 
 == References ==

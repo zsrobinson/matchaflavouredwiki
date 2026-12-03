@@ -6,6 +6,8 @@ The resource pack replaces the sound event <code>music.overworld.forest</code> w
 
 All other background music is vanilla.
 
+Since {{Version|1.12.10}}, the first time evil is banished from the [[surface]] in a world (when a player first picks up the dragon egg), the music stops for every player in the End and "Crete" plays as a victory song.<ref>{{Source|MF_datapack/data/matcha/function/mechanics/spawn_mechanic/banish_evil.mcfunction}}</ref>
+
 While a player is inside an [[abandoned village]], all music is stopped for them every tick. See [[Abandoned village#The inhabited house]].
 
 == Music discs ==
@@ -36,7 +38,7 @@ While a player is inside an [[abandoned village]], all music is stopped for them
 See [[Credits]].
 
 == Unused sounds ==
-The resource pack contains a sound event <code>matcha:custom.false_subwoofer_lullaby</code> that no disc or function uses, and an unused file <code>malachiteORG.ogg</code>.
+The resource pack contains a sound event <code>matcha:custom.false_subwoofer_lullaby</code> that no disc or function uses. Up to 1.12.9 it also had an unused file <code>malachiteORG.ogg</code>, which 1.12.10 deleted.
 
 == History ==
 {{History
@@ -44,6 +46,7 @@ The resource pack contains a sound event <code>matcha:custom.false_subwoofer_lul
 {{History line|1.0|Added the Golden disc.}}
 {{History line|1.12.1-alpha|Added the "Abbey" background track and three discs by DeBlezyBestie.}}
 {{History line|1.12.2|Elegy of the Abbey and Crete updated to new versions.}}
+{{History line|1.12.10|date=December 2, 2026|2="Crete" plays in the End the first time a player picks up the dragon egg. The unused file <code>malachiteORG.ogg</code> was removed.}}
 }}
 
 == References ==

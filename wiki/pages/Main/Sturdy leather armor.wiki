@@ -5,7 +5,7 @@
 The pieces are the [[Sturdy Leather Helmet|helmet]], [[Sturdy Leather Gambeson|gambeson]], [[Sturdy Leather Leggings|leggings]] and [[Sturdy Leather Boots|boots]]. They are repaired with tattered leather.
 
 === Chests ===
-[[Shipwreck]] supply chests give the pieces.<ref>{{Source|MF_datapack/data/matcha/loot_table/equipment/sturdy_leather/armour.json}}</ref><ref>{{Source|MF_datapack/data/minecraft/loot_table/chests/shipwreck_supply.json}}</ref> The [[village]] tannery's loot table, which once gave a piece from an older, weaker version of the set, is empty, and no other table rolls those older pieces.<ref>{{Source|MF_datapack/data/minecraft/loot_table/chests/village/village_tannery.json}}</ref>
+[[Shipwreck]] supply chests give the pieces.<ref>{{Source|MF_datapack/data/matcha/loot_table/equipment/sturdy_leather/armour.json}}</ref><ref>{{Source|MF_datapack/data/minecraft/loot_table/chests/shipwreck_supply.json}}</ref> Each of the four pieces is equally likely. Since {{Version|1.12.10}} the leggings come in three grades: the ordinary leggings (80% of the leggings found), uncommon leggings with a yellow name and a step height of 1.5 (15%), and rare leggings with an aqua name and a step height of 2 (5%). The crafted leggings have a step height of 1. The extra step height applies only while sprinting.<ref>{{Source|MF_datapack/data/matcha/loot_table/equipment/sturdy_leather/leggings_all_weighted.json}}</ref><ref>{{Source|MF_datapack/data/matcha/loot_table/equipment/sturdy_leather/rare_leggings.json}}</ref><ref>{{Source|MF_datapack/data/matcha/enchantment/step_height_2.json}}</ref> The [[village]] tannery's loot table, which once gave a piece from an older, weaker version of the set, is empty, and no other table rolls those older pieces.<ref>{{Source|MF_datapack/data/minecraft/loot_table/chests/village/village_tannery.json}}</ref>
 
 == Stats ==
 === Armor ===
@@ -20,6 +20,7 @@ Values are the item's real attributes; where the hand-written tooltip differs, t
 {{History line|1.10|The gambeson's armor was raised from 4 to 5, equal to the golden chestplate.}}
 {{History line|1.12.2|Safe fall distance raised from 1 to 2 per piece, and the armor can be repaired with tattered leather. Added the step height intrinsic.}}
 {{History line|1.12.6-alpha|Village tannery chests no longer contain sturdy leather armor.<ref>{{Source|MF_datapack/data/minecraft/loot_table/chests/village/village_tannery.json}}</ref>}}
+{{History line|1.12.10|date=December 2, 2026|Shipwreck supply chests can give uncommon and rare sturdy leather leggings with more step height.<ref>{{Source|MF_datapack/data/matcha/loot_table/equipment/sturdy_leather/leggings_all_weighted.json}}</ref>}}
 }}
 
 == References ==

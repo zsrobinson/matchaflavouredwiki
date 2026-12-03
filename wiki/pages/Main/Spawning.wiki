@@ -1,5 +1,5 @@
 {{Vanilla|Spawn|Spawning}}
-'''Spawning''' in [[Matcha Flavoured]] follows vanilla rules, with three layers of changes: the biome spawn lists are edited so that [[Husk|husks]] appear everywhere, a check run on every new hostile mob keeps everything but the undead off the open surface of the Overworld, and several hostile mobs' attributes are adjusted for the [[difficulty]]. After the [[Ender Dragon]] is killed, the surface becomes safe from hostile mobs altogether; see [[Surface]].
+'''Spawning''' in [[Matcha Flavoured]] follows vanilla rules, with three layers of changes: the biome spawn lists are edited so that [[Husk|husks]] appear everywhere, a check run on every new hostile mob keeps everything but the undead off the open surface of the Overworld, and several hostile mobs' attributes are adjusted for the [[difficulty]]. Once a player picks up the [[Ender Dragon|dragon egg]], the surface becomes safe from hostile mobs altogether, until the egg is put back on the exit portal; see [[Surface]].
 
 == Biome spawn lists ==
 The pack overrides the spawn lists of the Overworld biomes.<ref>{{Source|MF_datapack/data/minecraft/worldgen/biome/plains.json}}</ref> Compared to vanilla:
@@ -18,12 +18,15 @@ Other changes to natural spawning:
 == Surface check ==
 Every tick, the pack looks for "mundane hostile" mobs it hasn't checked yet: zombies, husks, drowned, zombie villagers, skeletons, strays, bogged, parched, creepers, spiders, cave spiders, slimes, endermen, witches and silverfish.<ref>{{Source|MF_datapack/data/matcha/tags/entity_type/mundane_hostiles.json}}</ref> Each one is checked once and then tagged so it isn't checked again.<ref name="tick">{{Source|MF_datapack/data/matcha/function/mechanics/spawn_mechanic/ticking.mcfunction}}</ref> The check applies to any way the mob appeared, including spawners, spawn eggs and zombie reinforcements, not only natural spawns.
 
-Before the Ender Dragon has been killed, the following mobs are removed as soon as they appear:<ref name="check">{{Source|MF_datapack/data/matcha/function/mechanics/spawn_mechanic/check_mob_spawn.mcfunction}}</ref>
+While evil isn't banished (before anyone has picked up the dragon egg, or after it has been put back), the following mobs are removed as soon as they appear:<ref name="check">{{Source|MF_datapack/data/matcha/function/mechanics/spawn_mechanic/check_mob_spawn.mcfunction}}</ref>
 * In the Overworld, any listed mob that is not [[Mobs#Undead|undead]] and can see the sky. Only zombies, husks, drowned, zombie villagers, skeletons, strays, bogged and parched can appear under the open sky.
 * Any creeper that can see the sky, even inside [[Trial Chambers|trial chambers]] or an [[Abbey|abbey]], and any creeper at Y=63 or above unless it is inside one of those structures.<ref>{{Source|MF_datapack/data/matcha/predicate/surface_spawn.json}}</ref> Unlike the other checks, this one doesn't test the dimension, so creepers at Y=63 or above are also removed in [[Hell]] and the End.<ref name="check" /> Creepers are therefore limited to caves below sea level.
 * A husk riding a camel husk is replaced by a new husk on foot, leaving the camel husk alone.<ref>{{Source|MF_datapack/data/matcha/function/mechanics/spawn_mechanic/remove_camel_husk_jockey.mcfunction}}</ref> Since 1.12.9 the function is also meant to remove camel husks outside deserts, but it moves the old husk instead, so they stay (see [[Known bugs]]).<ref>{{Source|MF_datapack/data/matcha/predicate/in_desert.json}}</ref>
 
-After the dragon has been killed, a stricter check replaces this one. See [[Surface]].
+While evil is banished, a stricter check replaces this one. See [[Surface]].
+
+=== Husks beside zombies ===
+Since {{Version|1.12.10}}, whenever a [[zombie]] passes the check in the Overworld and there is no [[husk]] within 70 blocks of it, a husk is summoned at the zombie's position. While evil is banished, the distance is 45 blocks. Like the zombie, the husk is checked on the next tick and modified for the difficulty.<ref name="check" /><ref name="safe">{{Source|MF_datapack/data/matcha/function/mechanics/spawn_mechanic/safe_surface.mcfunction}}</ref> Vanilla husks need the open sky to spawn naturally, so this is how husks appear in caves; the release notes describe it as "Husks now Spawn underground".<ref>{{Cite changelog|1.12.10|quote=Husks now Spawn underground}}</ref> It applies to every new zombie, including those from spawners, spawn eggs and reinforcements, and on the surface as well as underground.
 
 Removed mobs are teleported 1,000 blocks down and then killed, so they drop nothing and leave no trace.<ref name="check" />
 
@@ -46,6 +49,7 @@ This happens in every dimension, not just the Overworld.
 {{History line|1.12|Husk spawn weight lowered from 80 to 50.}}
 {{History line|1.12.1-alpha|Removed mobs are now killed as well as moved, to reduce lag. Husk spawn weight raised and group size lowered. Husk jockeys removed. Cats spawn in jungles. Drowned must be below Y=43 to spawn after the dragon is killed.}}
 {{History line|1.12.2|Mobs spawned from spawners no longer drop anything.}}
+{{History line|1.12.10|date=December 2, 2026|2=A husk is summoned beside each new zombie in the Overworld when no husk is within 70 blocks (45 while evil is banished), so husks also appear underground. The safe-surface rules start when a player picks up the dragon egg instead of when the dragon is first killed, and end when the egg is placed back on the exit portal.<ref>{{Source|MF_datapack/data/matcha/function/mechanics/spawn_mechanic/banish_evil.mcfunction}}</ref><ref>{{Source|MF_datapack/data/matcha/function/mechanics/spawn_mechanic/reinstate_evil.mcfunction}}</ref>}}
 }}
 
 == Trivia ==

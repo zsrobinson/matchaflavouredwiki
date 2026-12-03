@@ -73,11 +73,13 @@ At {{G|Warding}} 4 the copper armor's protection is pierced. A copper-wearing mo
 |-
 | [[Husk]] || Yes || Only at {{G|Warding}} 4
 |-
+| {{MCW|Ghast}} || Yes || Only at {{G|Warding}} 4
+|-
 | {{MCW|Zombie Nautilus}} || No || Yes, except at {{G|Warding}} 4
 |}
 <ref>{{Source|MF_datapack/data/matcha/tags/entity_type/warding_targets.json}}</ref><ref>{{Source|MF_datapack/data/matcha/tags/entity_type/warding_targets_slowed.json}}</ref>
 
-Zombie horses, skeleton horses and camel husks are not affected.
+Zombie horses, skeleton horses and camel husks are not affected. The ghast, added in {{Version|1.12.10}}, is the only target that isn't undead.<ref>{{Cite changelog|1.12.10|quote=Ghasts added to warding and warding stone targets}}</ref>
 
 === Notes ===
 * Warding works through walls. Only distance matters.
@@ -104,6 +106,7 @@ Separate particles for slowing and damage, and the particles now work on baby mo
 The Warding Shield was reduced from {{G|Warding}} 2 to {{G|Warding}} 1.
 Warding was removed from electrum tools.{{#tag:ref|The release notes say warding was removed from electrum tools, but the electrum axe ({{G|Warding}} 2) and electrum mattock ({{G|Warding}} 1) still carry it in the code ({{Source|MF_datapack/data/matcha/recipe/smithing/electrum_axe.json}}, {{Source|MF_datapack/data/matcha/recipe/smithing/electrum_mattock.json}}). The electrum pickaxe, shovel, hoe and dolabra have none.|group=note}}
 Fixed warding effects being inconsistent between levels.}}
+{{History line|1.12.10|date=December 2, 2026|2=Ghasts were added to the warding targets: every level damages them, and {{G|Warding}} 4 also slows them.<ref>{{Source|MF_datapack/data/matcha/tags/entity_type/warding_targets.json}}</ref>}}
 }}
 
 == Trivia ==

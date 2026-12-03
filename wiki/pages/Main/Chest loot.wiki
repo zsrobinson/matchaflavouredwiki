@@ -219,6 +219,7 @@ Shared tables that other chest tables call to pick a random piece of equipment.
 {{History line|1.12.5|date=October 10, 2026|Village chests give bread, apples and sweet berries again.<ref>{{Source|MF_datapack/data/minecraft/loot_table/chests/village/village_plains_house.json|at=d41ac64dd7efde6748884d02c75a46b8f4800797}}</ref>}}
 {{History line|1.12.6-alpha|date=October 14, 2026|All village chest loot tables are empty.<ref>{{Source|MF_datapack/data/minecraft/loot_table/chests/village/village_plains_house.json}}</ref>
 * Abandoned camp chests and barrels get their own loot tables.}}
+{{History line|1.12.10|date=December 2, 2026|Abbey and papal outpost decorated pots give raw iron and raw copper instead of ingots.<ref>{{Source|MF_datapack/data/minecraft/loot_table/pots/abbey/common.json}}</ref><ref>{{Cite changelog|1.12.10|quote=Errant structures still had ingots as loot instead of raw materials, this has been fixed}}</ref>}}
 }}
 
 == See also ==

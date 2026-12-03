@@ -77,7 +77,7 @@ The pack also overrides the loot tables of these mobs:<ref>{{Source|MF_datapack/
 |-
 | Frog || 1 {{ItemLink|Raw Flesh}} || nothing
 |-
-| Ghast || 1 ghast tear (+0–1 Looting); sulfur chunks || 0–1 ghast tear
+| Ghast || 1 ghast tear (+0–1 Looting); 0–2 sulfur chunks (+0–1 Looting); both only on a player kill || 0–1 ghast tear, 0–2 gunpowder
 |-
 | Guardian || 0–1 wet sponge (player kill); a 2 in 3 chance of one roll of the biome's [[Fishing|fishing]] table (since 1.12.8-beta; cod before, and the whole fishing table with its junk in 1.12.8-beta) || prismarine, cod
 |-
@@ -123,6 +123,7 @@ Several vanilla drops also appear under the pack's names: creepers and ghasts dr
 {{History line|1.12.2|Mobs from spawners drop nothing.}}
 {{History line|1.12.4|Foxes drop nothing: their rewritten loot table can't be loaded.<ref>{{Source|MF_datapack/data/minecraft/loot_table/entities/fox.json|at=acec32328368f3985c45f8077732d92a664f3d13}}</ref>}}
 {{History line|1.12.5|Foxes drop raw flesh and their pelt again.<ref>{{Cite changelog|1.12.5|quote=Fox Pelts actually fixed}}</ref>}}
+{{History line|1.12.10|date=December 2, 2026|Ghasts drop ghast tears and sulfur chunks only when killed by a player.<ref>{{Source|MF_datapack/data/minecraft/loot_table/entities/ghast.json}}</ref><ref>{{Cite changelog|1.12.10|quote=Ghast no longer drop loot unless killed by players}}</ref>}}
 }}
 
 == Trivia ==

@@ -23,7 +23,7 @@ One pith and one [[Stabilized Estus]] make 16 eyes of ender, enough to fill an {
 == Behavior ==
 Pith lying on the ground gives off small electric spark particles.<ref>{{Source|MF_datapack/data/matcha/function/timers/0_5/item_particles.mcfunction}}</ref>
 
-Pith is a turtle scute with rare rarity. Baby turtles drop a [[Turtle Shellmet]] instead of a scute when they grow up. The vanilla turtle shell recipe is removed.
+Pith is a turtle scute with rare rarity. Baby turtles drop a [[Turtle Shellmet]] instead of a scute when they grow up. The vanilla turtle shell recipe is removed. Since {{Version|1.12.10}} the shellmet a turtle drops has no repair material, so pith can't repair it.<ref>{{Source|MF_datapack/data/minecraft/loot_table/gameplay/turtle_grow.json}}</ref>
 
 == Advancements ==
 {| class="wikitable"
@@ -44,6 +44,7 @@ Pith is a turtle scute with rare rarity. Baby turtles drop a [[Turtle Shellmet]]
 {{History line|1.12.2|The Mouthpiece's trade costs 2 Crystal Hearts instead of 1.<ref>{{Source|MF_datapack/data/matcha/villager_trade/librarian/5/crystal_heart.json}}</ref>}}
 {{History line|1.12.3|Turtle scutes that are not the pack's Divine Fragment are no longer removed.}}
 {{History line|1.12.6-alpha|Renamed from "Divine Fragment" to "Pith".<ref>{{Source|MF_resourcepack/assets/minecraft/lang/en_us.json}}</ref>}}
+{{History line|1.12.10|date=December 2, 2026|Turtle shellmets dropped by turtles can no longer be repaired with pith.<ref>{{Cite changelog|1.12.10|quote=Turtle Shellmets can no longer be repaired with piths}}</ref>}}
 }}
 
 == See also ==

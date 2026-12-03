@@ -55,13 +55,15 @@ Versions are published on Modrinth. Until 1.12.1-alpha the datapack and resource
 | {{Version|1.12.8-beta}} || Poplar Drop || Beta || 2026-10-23 || 26.3 || Redstone ore becomes the fossil (bones); Kettle, Sparkling Mead and Suimono renames; Zephyr only on leather boots; new worlds can't start on Hard; wandering trader village maps fixed.
 |-
 | {{Version|1.12.9}} || Poplar Release || Release || 2026-10-31 || 26.3 || Full release of the 26.3 port; the pack's own Hero of the Village gifts, fishing odds retuned, slab-to-block recipes, cake reworked, invalid Wither spawns refund their skulls.
+|-
+| {{Version|1.12.10}} || Copper, Bug Fixes, Dragon Egg || Release || 2026-12-02 || 26.3 || Copper buckets and saddles, shelf mushroom foods, plant food for dogs; the dragon egg banishes surface mobs and putting it back restores them; step height moved to sturdy leather leggings; experience orbs hidden.
 |}
 
 The resource pack of 1.12.2-beta was published as a separate Modrinth version with the same number, titled "See DP (This is the Resource Pack)".
 
 == In development ==
 {{Main|Upcoming features}}
-The repository's default branch, <code>26.3</code>, holds the ''Minecraft'' 26.3 port, released as the alpha [[Matcha Flavoured 1.12.6-alpha|1.12.6-alpha]], the betas [[Matcha Flavoured 1.12.7-beta|1.12.7-beta]] and [[Matcha Flavoured 1.12.8-beta|1.12.8-beta]], and then in full as [[Matcha Flavoured 1.12.9|1.12.9]], which replaced [[Matcha Flavoured 1.12.5|1.12.5]] (made from the <code>26.2</code> branch) as the newest full release. The 1.12.9 release notes say the pack is "on break": no more features will be added for some time, and the developer plans to port the pack when the next ''Minecraft'' drop comes out and to redo the [[freezing water]] effect then.<ref>{{Cite changelog|1.12.9|quote=Matcha is on break!}}</ref> Future versions are to have a "recap" changelog of everything added since the previous release.<ref>{{Cite changelog|1.12.9|quote=For future versions I wil have a big "recap" changelog with everything added since the last release.}}</ref>
+The repository's default branch, <code>26.3</code>, holds the ''Minecraft'' 26.3 port, released as the alpha [[Matcha Flavoured 1.12.6-alpha|1.12.6-alpha]], the betas [[Matcha Flavoured 1.12.7-beta|1.12.7-beta]] and [[Matcha Flavoured 1.12.8-beta|1.12.8-beta]], and then in full as [[Matcha Flavoured 1.12.9|1.12.9]], which replaced [[Matcha Flavoured 1.12.5|1.12.5]] (made from the <code>26.2</code> branch) as the newest full release. The 1.12.9 release notes said the pack was "on break", with no more features for some time.<ref>{{Cite changelog|1.12.9|quote=Matcha is on break!}}</ref> A month later, [[Matcha Flavoured 1.12.10|1.12.10]] followed from the same branch: mostly bug fixes, with a few small additions such as copper buckets and the dragon egg's control over [[Surface|surface spawning]]. Its notes look ahead to the next update, "Update ecologic", which is being built on the <code>26.3-indev</code> branch.<ref>{{Cite changelog|1.12.10|quote=Im waiting on the Update ecologic}}</ref>
 
 == References ==
 {{reflist}}

@@ -15,12 +15,13 @@ The [[Mason]] sells 2 [[Bulk blocks|bulk deepslate]] for 1 [[obol]] at the appre
 
 == Usage ==
 {{Uses}}
-Cobbled deepslate, like cobblestone, can be blasted into [[gravel]]. Four cobbled deepslate make 4 polished deepslate, the main ingredient of the [[Blast Furnace|blast furnace]]; see [[Progression]]. Deepslate can also be fired into polished deepslate in a mud kiln ({{Value|Polished Deepslate|cook_time|station=Mud Kiln}}), one block for one.<ref>{{Source|MF_datapack/data/matcha/recipe/kiln/polished_deepslate.json}}</ref> Two cobbled deepslate slabs craft back into a cobbled deepslate block. Picking up cobbled deepslate unlocks both recipes, along with the kiln recipe for deepslate.<ref>{{Source|MF_datapack/data/matcha/recipe/crafting/cobbled_deepslate_from_slabs.json}}</ref><ref>{{Source|MF_datapack/data/matcha/advancement/recipe_unlocks/cobbled_deepslate.json}}</ref>
+Cobbled deepslate, like cobblestone, can be blasted into [[gravel]]. Four cobbled deepslate make 4 polished deepslate, the main ingredient of the [[Blast Furnace|blast furnace]]; see [[Progression]]. Deepslate can also be fired into polished deepslate in a mud kiln ({{Value|Polished Deepslate|cook_time|station=Mud Kiln}}), one block for one.<ref>{{Source|MF_datapack/data/matcha/recipe/kiln/polished_deepslate.json}}</ref> Two cobbled deepslate slabs craft back into a cobbled deepslate block. Four {{MCW|Flint|flint}} and four [[Clay Ball|clay balls]] around one cobbled deepslate make 4 cobbled deepslate, a recipe that picking up flint unlocks; it multiplies cobbled deepslate the player already has.<ref>{{Source|MF_datapack/data/matcha/recipe/crafting/cobbled_deepslate.json}}</ref><ref>{{Source|MF_datapack/data/matcha/advancement/recipe_unlocks/flint.json}}</ref> Picking up cobbled deepslate unlocks both recipes, along with the kiln recipe for deepslate.<ref>{{Source|MF_datapack/data/matcha/recipe/crafting/cobbled_deepslate_from_slabs.json}}</ref><ref>{{Source|MF_datapack/data/matcha/advancement/recipe_unlocks/cobbled_deepslate.json}}</ref>
 
 == History ==
 {{History
 |{{History line|1.12.1-alpha|Deepslate recipes and their unlocks were reworked; cracked deepslate bricks can be blasted into cobbled deepslate.}}
 {{History line|1.12.9|date=October 31, 2026|Deepslate can be fired into polished deepslate in a mud kiln, and two cobbled deepslate slabs craft back into cobbled deepslate.}}
+{{History line|1.12.10|date=December 2, 2026|2=The flint and clay recipe for cobbled deepslate needs a cobbled deepslate in the middle: four flint, four clay balls and one cobbled deepslate make 4, where two flint and two clay balls used to make 1. Before, cobbled deepslate could be crafted without going underground.<ref>{{Source|MF_datapack/data/matcha/recipe/crafting/cobbled_deepslate.json}}</ref><ref>{{Cite changelog|1.12.10|quote=Deepslate could be obtained without going underground, that has been fixed}}</ref>}}
 }}
 == References ==
 {{reflist}}

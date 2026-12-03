@@ -6,7 +6,7 @@ The '''warding shield''' is a {{MCW|Shield|shield}} inlaid with silver and paint
 == Obtaining ==
 === Smithing ===
 {{Recipes}}
-A [[silver bullion]] goes in the template slot, a shield in the base slot and a Nazar in the addition slot. The shield's face shows a fixed nazar pattern (a light blue circle with a black flower on white, with a blue border), whose banner layers are hidden from the tooltip.<ref>{{Source|MF_datapack/data/matcha/recipe/smithing/warding_shield.json}}</ref> Enchantments on the original shield are kept (see [[Set bonus#Intrinsic enchantments|intrinsic enchantments]]).
+A Nazar goes in the template slot, a shield in the base slot and a [[silver bullion]] in the addition slot. The shield's face shows a fixed nazar pattern (a light blue circle with a black flower on white, with a blue border), whose banner layers are hidden from the tooltip.<ref>{{Source|MF_datapack/data/matcha/recipe/smithing/warding_shield.json}}</ref> Enchantments on the original shield are kept (see [[Set bonus#Intrinsic enchantments|intrinsic enchantments]]).
 
 == Usage ==
 === Blocking ===
@@ -29,6 +29,7 @@ Smithing the warding shield grants ''Convoymaster'' ("Affix a Nazar to an Shield
 {{History line|1.12.2|Reduced from {{G|Warding}} 2 to {{G|Warding}} 1, since warding from both hands now stacks.}}
 {{History line|1.12.4|The new [[Updating items|item updater]] turned any ordinary shield held in either hand into a warding shield.<ref>{{Source|MF_datapack/data/matcha_item/advancement/trigger/warding_shield.json|at=acec32328368f3985c45f8077732d92a664f3d13}}</ref>}}
 {{History line|1.12.5|Ordinary shields are no longer turned into warding shields, except one in the main hand while another ordinary shield is in the off hand (see [[Known bugs]]).<ref>{{Cite changelog|1.12.5|quote=Shields no longer turn into fake warding shields}}</ref><ref>{{Source|MF_datapack/data/matcha_item/advancement/trigger/warding_shield.json}}</ref><ref>{{Source|MF_datapack/data/matcha_item/predicate/mainhand/warding_shield.json}}</ref>}}
+{{History line|1.12.10|date=December 2, 2026|2=The nazar goes in the template slot and the silver bullion in the addition slot, the other way round from before.<ref>{{Source|MF_datapack/data/matcha/recipe/smithing/warding_shield.json}}</ref><ref>{{Cite changelog|1.12.10|quote=Fixed confusing Warding Sword and Shield Recipes (not-manu)}}</ref>}}
 }}
 
 == See also ==

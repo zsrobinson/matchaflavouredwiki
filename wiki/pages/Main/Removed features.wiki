@@ -5,7 +5,7 @@ This page lists vanilla features that [[Matcha Flavoured]] removes or disables, 
 ; Stone tools
 : The vanilla stone tool recipes are blocked. Progression goes from wood straight to copper.<ref>{{Source|README.md}}</ref> See [[Progression]]. Until {{Version|1.12.9}} toolsmiths and weaponsmiths could still give stone tools as hero-of-the-village gifts; since then nothing in the pack gives them.
 ; Hunger
-: The food bar is hidden, and the pack gives Saturation whenever the food level falls to 8 or lower, so the player can always sprint and food matters only for healing and effects. Until 1.12.6-alpha it also gave Hunger at 10 or more to hold the level down.<ref>{{Source|MF_datapack/data/matcha/function/mechanics/manage_hunger.mcfunction}}</ref> See [[Hunger]].
+: The food bar is hidden, and the pack gives Saturation whenever the food level falls to 8 or lower, so the player can always sprint and food matters only for healing and effects. It also gives a hidden Hunger effect to hold the level down, at 10 or more until 1.12.6-alpha and again at 11 or more since {{Version|1.12.10}}.<ref>{{Source|MF_datapack/data/matcha/function/mechanics/manage_hunger.mcfunction}}</ref> See [[Hunger]].
 ; Natural regeneration
 : The <code>natural_health_regeneration</code> gamerule is set to false on first load. The player heals by eating.<ref>{{Source|MF_datapack/data/matcha/function/setup/gamerules.mcfunction}}</ref> See [[Natural regeneration]].
 ; Item loss on death

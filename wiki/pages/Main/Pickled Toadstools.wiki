@@ -6,7 +6,7 @@
 
 === Crafting ===
 {{Recipes}}
-A raw red mushroom, a brown mushroom and a glass bottle. Obtaining a [[Braised Toadstool|braised toadstool]] is meant to unlock the recipe, but a pack bug keeps it out of the recipe book (see [[Known bugs]]).
+A raw red mushroom, a brown mushroom and a glass bottle. Picking up a red mushroom unlocks the recipe.<ref>{{Source|MF_datapack/data/matcha/advancement/recipe_unlocks/red_mushroom.json}}</ref>
 
 == Usage ==
 
@@ -17,6 +17,7 @@ It can't be eaten. Like a splash potion, it is thrown and applies Poison II for 
 {{History|
 {{History line|0.7-alpha|Added pickled toadstools.}}
 {{History line|1.12.1-alpha|Throwable foods got proper colors and particles.}}
+{{History line|1.12.10|date=December 2, 2026|Picking up a red mushroom unlocks the recipe. It was meant to be unlocked by obtaining a [[Braised Toadstool|braised toadstool]], but that check looked for the wrong item model, so the recipe never reached the recipe book.<ref>{{Source|MF_datapack/data/matcha/advancement/recipe_unlocks/red_mushroom.json}}</ref>}}
 }}
 
 == See also ==

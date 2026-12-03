@@ -6,7 +6,7 @@ The '''silver sword''' is an [[Iron equipment|iron sword]] inlaid with silver an
 == Obtaining ==
 === Smithing ===
 {{Recipes}}
-[[Silver Bullion]] serves as the smithing template. Silver is found mainly in mountains and [[Abbey]]s. Enchantments already on the iron sword are kept; where the old sword and the silver sword share an enchantment, the higher level is used (see [[Set bonus#Intrinsic enchantments|intrinsic enchantments]]).<ref>{{Source|MF_datapack/data/matcha/function/mechanics/intrinsic_enchants/select_higher_level.mcfunction}}</ref>
+A [[Nazar]] goes in the template slot, an iron sword in the base slot and a [[Silver Bullion|silver bullion]] in the addition slot.<ref>{{Source|MF_datapack/data/matcha/recipe/smithing/silver_sword.json}}</ref> Silver is found mainly in mountains and [[Abbey]]s. Enchantments already on the iron sword are kept; where the old sword and the silver sword share an enchantment, the higher level is used (see [[Set bonus#Intrinsic enchantments|intrinsic enchantments]]).<ref>{{Source|MF_datapack/data/matcha/function/mechanics/intrinsic_enchants/select_higher_level.mcfunction}}</ref>
 
 == Usage ==
 === Weapon ===
@@ -27,6 +27,7 @@ Smithing the silver sword grants ''Sabbatarian'' ("Affix a Nazar to an Iron Swor
 {{History line|1.03|The silver sword was nerfed.}}
 {{History line|1.12.1-alpha|The silver sword can now only be repaired with Nazars or lapis.}}
 {{History line|1.12.2|Warding from held items now stacks.}}
+{{History line|1.12.10|date=December 2, 2026|2=The nazar goes in the template slot and the silver bullion in the addition slot, the other way round from before.<ref>{{Source|MF_datapack/data/matcha/recipe/smithing/silver_sword.json}}</ref><ref>{{Cite changelog|1.12.10|quote=Fixed confusing Warding Sword and Shield Recipes (not-manu)}}</ref>}}
 }}
 
 == See also ==

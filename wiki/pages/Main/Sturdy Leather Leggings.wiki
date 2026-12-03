@@ -11,6 +11,8 @@
 
 === Chest loot ===
 {{Sources}}
+[[Shipwreck]] supply chests can hold the leggings in three grades: ordinary leggings like the crafted ones (80% of the leggings found), uncommon leggings with a yellow name and a step height of 1.5 (15%), and rare leggings with an aqua name and a step height of 2 (5%).<ref>{{Source|MF_datapack/data/matcha/loot_table/equipment/sturdy_leather/leggings_all_weighted.json}}</ref><ref>{{Source|MF_datapack/data/matcha/loot_table/equipment/sturdy_leather/uncommon_leggings.json}}</ref> See [[Sturdy leather armor#Chests]].
+
 In 1.12.2, the leggings found in [[village]] tannery chests were an older, invisible version of the item. The table still gave that older version in 1.12.5, though the pack's [[abandoned village]]s have no loot chests; since {{Version|1.12.6-alpha}} the tannery table is empty.<ref>{{Source|MF_datapack/data/minecraft/loot_table/chests/village/village_tannery.json}}</ref> See [[Sturdy leather armor#Chests]].
 
 == Usage ==
@@ -25,6 +27,7 @@ They can be repaired in an [[anvil]] with [[tattered leather]]. The pack resets 
 {{History|
 {{History line|0.4-alpha|Added.}}
 {{History line|1.12.2|Safe fall distance raised from 1 to 2 per piece, and the armor can be repaired with tattered leather.}}
+{{History line|1.12.10|date=December 2, 2026|Uncommon and rare leggings, with a step height of 1.5 and 2, can be found in shipwreck supply chests.<ref>{{Source|MF_datapack/data/matcha/loot_table/equipment/sturdy_leather/leggings_all_weighted.json}}</ref>}}
 }}
 
 == References ==

@@ -12,7 +12,7 @@ Sulfur chunks drop from the pack's sulfur ores: [[Sulfur Deposit|sulfur deposits
 * A block of potent sulfur crafts into 9.<ref>{{Source|MF_datapack/data/matcha/recipe/crafting/sulfur_chunk_from_potent_sulfur.json}}</ref>
 
 === Mob loot ===
-Creepers and ghasts drop sulfur chunks as they drop gunpowder in vanilla. Sulfur cubes, which drop nothing in vanilla, drop 1–2 sulfur chunks and 1–2 [[Sulfur Goo|sulfur goo]] when killed by a player.<ref>{{Source|MF_datapack/data/minecraft/loot_table/entities/sulfur_cube.json}}</ref>
+Creepers and ghasts drop sulfur chunks as they drop gunpowder in vanilla; since {{Version|1.12.10}} ghasts drop them, like their tears, only when killed by a player.<ref>{{Source|MF_datapack/data/minecraft/loot_table/entities/ghast.json}}</ref> Sulfur cubes, which drop nothing in vanilla, drop 1–2 sulfur chunks and 1–2 [[Sulfur Goo|sulfur goo]] when killed by a player.<ref>{{Source|MF_datapack/data/minecraft/loot_table/entities/sulfur_cube.json}}</ref>
 
 === Other sources ===
 {{Sources}}
@@ -34,6 +34,7 @@ Picking up a sulfur chunk unlocks the TNT, fire charge, green dye, sulfur and po
 |{{History line|0.4-alpha|Sulfur was renamed sulfur chunk, with a slightly changed texture.<br />Sulfur chunks work with the new vanilla sulfur blocks.<br />Sulfurous quartz deposits drop both sulfur and quartz.}}
 {{History line|1.12.1-alpha|The witch loot table no longer drops sulfur chunks.}}
 {{History line|1.12.8-beta|date=October 23, 2026|Redstone ore, the sulfurous quartz deposit, became the [[fossil]] and no longer drops sulfur chunks. [[Sulfur Deposit|Sulfur deposits]] became rarer.<ref>{{Source|MF_datapack/data/minecraft/loot_table/blocks/redstone_ore.json}}</ref>}}
+{{History line|1.12.10|date=December 2, 2026|Ghasts drop sulfur chunks only when killed by a player.<ref>{{Source|MF_datapack/data/minecraft/loot_table/entities/ghast.json}}</ref>}}
 }}
 
 == References ==

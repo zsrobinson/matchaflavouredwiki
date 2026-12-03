@@ -53,7 +53,11 @@ The helper table <code>matcha:archaeology/statues</code>, called from other tabl
 {{History
 |{{History line|0.6-alpha|Suspicious gravel added to abandoned village houses.}}
 {{History line|1.10|Nautilus shells added to archaeology; The Avesta added to desert wells; added grave loot in Papal Outposts.}}
+{{History line|1.12.10|date=December 2, 2026|Suspicious gravel in abandoned village houses gives raw iron instead of iron ingots.<ref>{{Source|MF_datapack/data/minecraft/loot_table/archaeology/village_plains.json}}</ref><ref>{{Cite changelog|1.12.10|quote=Errant structures still had ingots as loot instead of raw materials, this has been fixed}}</ref>}}
 }}
+
+== References ==
+{{Reflist}}
 
 {{Navbox world}}
 [[Category:Loot]]

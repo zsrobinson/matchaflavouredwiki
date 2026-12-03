@@ -9,12 +9,13 @@ The deepslate variant is '''deepslate hematite'''.
 As vanilla iron ore.
 
 === Breaking ===
-Mined with a pickaxe (see [[Tools#Mining levels]]), hematite drops 1 raw iron, affected by [[Fortune]] and the [[Electrum equipment|electrum]] intrinsic.<ref>{{Source|MF_datapack/data/minecraft/loot_table/blocks/iron_ore.json}}</ref> Deepslate hematite also drops 1 raw iron, with the same bonuses.<ref>{{Source|MF_datapack/data/minecraft/loot_table/blocks/deepslate_iron_ore.json}}</ref> Tools with the adamant intrinsic drop iron ingots instead (1 from hematite, 1 to 2 from deepslate hematite), with the same Fortune and electrum bonuses. Silk Touch drops the block.
+Mined with a pickaxe (see [[Tools#Mining levels]]), hematite drops 1 raw iron, affected by [[Fortune]] and the [[Electrum equipment|electrum]] intrinsic.<ref>{{Source|MF_datapack/data/minecraft/loot_table/blocks/iron_ore.json}}</ref> Deepslate hematite drops 1 to 2 raw iron, with the same bonuses.<ref>{{Source|MF_datapack/data/minecraft/loot_table/blocks/deepslate_iron_ore.json}}</ref> Tools with the adamant intrinsic drop iron ingots instead (1 from hematite, 1 to 2 from deepslate hematite), with the same Fortune and electrum bonuses. Silk Touch drops the block.
 
 == History ==
 {{History|
 {{History line|1.12.3|Hematite has its own loot table, applying Fortune and electrum like deepslate hematite.<ref>{{Source|MF_datapack/data/minecraft/loot_table/blocks/iron_ore.json}}</ref>}}
-{{History line|1.12.6-alpha|Deepslate hematite drops 1 raw iron instead of 2, and adamant tools drop 1 to 2 ingots from it instead of 2.<ref>{{Source|MF_datapack/data/minecraft/loot_table/blocks/deepslate_iron_ore.json}}</ref>}}
+{{History line|1.12.6-alpha|Deepslate hematite drops 1 raw iron instead of 2, and adamant tools drop 1 to 2 ingots from it instead of 2.<ref>{{Source|MF_datapack/data/minecraft/loot_table/blocks/deepslate_iron_ore.json|at=cc550101404351ebc812b5fa89bbcaac74d4ca5e}}</ref>}}
+{{History line|1.12.10|date=December 2, 2026|Deepslate hematite drops 1 to 2 raw iron instead of 1, the same count as the ingots adamant tools get from it.<ref>{{Source|MF_datapack/data/minecraft/loot_table/blocks/deepslate_iron_ore.json}}</ref><ref>{{Cite changelog|1.12.10|quote=Deepslate Iron did not drop double iron}}</ref>}}
 }}
 
 == References ==

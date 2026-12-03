@@ -132,6 +132,7 @@ Because the stopwatch only matches for a fraction of a second, whether a player 
 * Added "a new secret recipe found in a chest somewhere".}}
 {{History line|1.10|date=August 10, 2026|Removed the old village predicates (<code>in_village_on_oak_*</code>).}}
 {{History line|1.12.8-beta|date=October 23, 2026|Changed what triggers the [[#The inhabited house|inhabited house]]'s secret: its scripts now run only while a player is inside a village, and one distance is now measured from a different point. Removed the hidden advancement <code>matcha:mechanics/enter_village</code> and the <code>eerie</code> score.}}
+{{History line|1.12.10|date=December 2, 2026|Suspicious gravel in abandoned village houses gives raw iron instead of iron ingots.<ref>{{Source|MF_datapack/data/minecraft/loot_table/archaeology/village_plains.json}}</ref><ref>{{Cite changelog|1.12.10|quote=Errant structures still had ingots as loot instead of raw materials, this has been fixed}}</ref>}}
 }}
 
 == Trivia ==

@@ -1,16 +1,22 @@
 {{Vanilla|Bucket}}
 {{Infobox auto}}
-A '''bucket''' is an iron item. [[Matcha Flavoured]] replaces its recipe with one that gives more when made from steel.
+A '''bucket''' is a container for water, lava and milk. In [[Matcha Flavoured]] it is made of copper instead of iron, so it is available before the player needs iron.
 
 == Obtaining ==
 {{Recipes}}
-3 iron ingots make 1 bucket, as in vanilla; 3 [[Steel Alloy|steel alloy]] make 4. The vanilla recipe is removed.<ref>{{Source|MF_datapack/data/matcha/recipe/crafting/bucket_from_iron.json}}</ref><ref>{{Source|MF_datapack/pack.mcmeta}}</ref>
+3 [[Copper Ingot|copper ingots]] in the vanilla bucket shape make 1 bucket, and picking up a copper ingot unlocks the recipe. The vanilla iron recipe is removed.<ref>{{Source|MF_datapack/data/matcha/recipe/crafting/bucket_from_copper.json}}</ref><ref>{{Source|MF_datapack/data/matcha/advancement/recipe_unlocks/copper_ingot.json}}</ref><ref>{{Source|MF_datapack/pack.mcmeta}}</ref> The developer made the change because players "still felt they needed to rush iron".<ref>{{Cite changelog|1.12.10|quote=People still felt they needed to rush iron, I want to give them as little excuse as possible to do that (except shields maybe)}}</ref>
 
 === Other sources ===
 {{Sources}}
 
 == Usage ==
 {{Uses|none=An empty bucket is not an ingredient in any recipe; it works as in vanilla.}}
+
+== History ==
+{{History|
+{{History line|1.12.10|date=December 2, 2026|2=Buckets are crafted from 3 copper ingots. Before, the pack's recipes made 1 bucket from 3 iron ingots, as in vanilla, or 4 from 3 [[Steel Alloy|steel alloy]]; both were removed.<ref>{{Cite changelog|1.12.10|quote=Buckets are now copper instead of Iron}}</ref>}}
+}}
+
 == References ==
 {{reflist}}
 
