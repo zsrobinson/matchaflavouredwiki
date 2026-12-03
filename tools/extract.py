@@ -215,6 +215,8 @@ def render_text(comp):
         return ''
     if isinstance(comp, str):
         return glyph_text(comp)
+    if isinstance(comp, (bool, int, float)):
+        return str(comp).lower() if isinstance(comp, bool) else str(comp)  # a primitive is a text component too
     if isinstance(comp, list):
         return ''.join(render_text(c) for c in comp)
     s = ''

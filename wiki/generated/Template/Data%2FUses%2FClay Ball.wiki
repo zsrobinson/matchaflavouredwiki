@@ -6,8 +6,8 @@
 | {{Cooking|station=Kindling|Input=Clay Ball|Output=Brick|time=5|note=5 s, 0.3 XP}}
 |-
 | [[Cobbled Deepslate]]
-| 2 × {{MCW|Flint}} +<br />2 × [[Clay Ball]]
-| {{Crafting|A1=Flint|A2=Clay Ball|B1=Clay Ball|B2=Flint|Output=Cobbled Deepslate}}
+| 4 × {{MCW|Flint}} +<br />4 × [[Clay Ball]] +<br />[[Cobbled Deepslate]]
+| {{Crafting|A1=Flint|A2=Clay Ball|A3=Flint|B1=Clay Ball|B2=Cobbled Deepslate|B3=Clay Ball|C1=Flint|C2=Clay Ball|C3=Flint|Output=Cobbled Deepslate,4}}
 |-
 | [[Brick]]
 | [[Clay Ball]]

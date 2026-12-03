@@ -206,6 +206,15 @@ return {
 		["eat_time"] = { "0.8 seconds", raw = "0.8" },
 		["heals"] = { "{{Hp|2}}", hearts = "1 heart", raw = "2" },
 	},
+	["Braised Shelf Mushrooms"] = {
+		["cook_time"] = { error = "Braised Shelf Mushrooms cooks in different times at different stations: give station=" },
+		["cook_time:Kindling"] = { "10 seconds", clock = "0:10", seconds = "10 seconds", secs = "10", ticks = "200" },
+		["cook_time:Oven"] = { "5 seconds", clock = "0:05", seconds = "5 seconds", secs = "5", ticks = "100" },
+		["duration:Jump Boost"] = { "30 seconds", clock = "0:30", minutes = "0.5 minutes", seconds = "30 seconds", secs = "30", ticks = "600" },
+		["eat_time"] = { "0.8 seconds", raw = "0.8" },
+		["heals"] = { "{{Hp|2}}", hearts = "1 heart", raw = "2" },
+		["level:Jump Boost"] = { "II", raw = "2", roman = "II" },
+	},
 	["Braised Toadstool"] = {
 		["cook_time"] = { error = "Braised Toadstool cooks in different times at different stations: give station=" },
 		["cook_time:Kindling"] = { "10 seconds", clock = "0:10", seconds = "10 seconds", secs = "10", ticks = "200" },
@@ -1272,6 +1281,12 @@ return {
 		["eat_time"] = { "1.6 seconds", raw = "1.6" },
 		["heals"] = { "{{Hp|8}}", hearts = "4 hearts", raw = "8" },
 	},
+	["Pickled Shelf Mushrooms"] = {
+		["duration:Jump Boost"] = { "5 minutes", clock = "5:00", minutes = "5 minutes", seconds = "300 seconds", secs = "300", ticks = "6000" },
+		["eat_time"] = { "1.6 seconds", raw = "1.6" },
+		["heals"] = { "{{Hp|4}}", hearts = "2 hearts", raw = "4" },
+		["level:Jump Boost"] = { "II", raw = "2", roman = "II" },
+	},
 	["Pink Glazed Terracotta"] = {
 		["cook_time"] = { "5 seconds", clock = "0:05", seconds = "5 seconds", secs = "5", ticks = "100" },
 		["cook_time:Mud Kiln"] = { "5 seconds", clock = "0:05", seconds = "5 seconds", secs = "5", ticks = "100" },
@@ -1348,11 +1363,6 @@ return {
 	["Quartz"] = {
 		["cook_time"] = { "5 seconds", clock = "0:05", seconds = "5 seconds", secs = "5", ticks = "100" },
 		["cook_time:Blast Furnace"] = { "5 seconds", clock = "0:05", seconds = "5 seconds", secs = "5", ticks = "100" },
-	},
-	["Ramen"] = {
-		["duration:Regeneration"] = { "30 seconds", clock = "0:30", minutes = "0.5 minutes", seconds = "30 seconds", secs = "30", ticks = "600" },
-		["eat_time"] = { "1.6 seconds", raw = "1.6" },
-		["level:Regeneration"] = { "I", raw = "1", roman = "I" },
 	},
 	["Raw Poultry"] = {
 		["duration:Hunger"] = { "30 seconds", clock = "0:30", minutes = "0.5 minutes", seconds = "30 seconds", secs = "30", ticks = "600" },
@@ -1508,6 +1518,12 @@ return {
 		["cook_time"] = { "2.5 seconds", clock = "0:02", seconds = "2.5 seconds", secs = "2.5", ticks = "50" },
 		["cook_time:Mud Kiln"] = { "2.5 seconds", clock = "0:02", seconds = "2.5 seconds", secs = "2.5", ticks = "50" },
 		["cook_time:Oven"] = { "2.5 seconds", clock = "0:02", seconds = "2.5 seconds", secs = "2.5", ticks = "50" },
+	},
+	["Springy Stroganoff"] = {
+		["duration:Jump Boost"] = { "10 minutes", clock = "10:00", minutes = "10 minutes", seconds = "600 seconds", secs = "600", ticks = "12000" },
+		["eat_time"] = { "1.8 seconds", raw = "1.8" },
+		["heals"] = { "{{Hp|12}}", hearts = "6 hearts", raw = "12" },
+		["level:Jump Boost"] = { "III", raw = "3", roman = "III" },
 	},
 	["Steak"] = {
 		["cook_time"] = { error = "Steak cooks in different times at different stations: give station=" },

@@ -1,6 +1,10 @@
 <includeonly>{| class="wikitable recipe-table"
 ! Name !! Ingredients !! Recipe
 |-
+| [[Brown Dye]]
+| [[Orange Dye]] +<br />[[Black Dye]]
+| {{Crafting|A1=Orange Dye|B1=Black Dye|Output=Brown Dye,2|shapeless=1}}
+|-
 | [[Brown Dye]] <small>(vanilla recipe)</small>
 | [[Cocoa Beans]]
 | {{Crafting|A1=Cocoa Beans|Output=Brown Dye|shapeless=1}}

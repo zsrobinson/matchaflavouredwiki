@@ -1,0 +1,11 @@
+<includeonly><small>Loot table <code>matcha:equipment/sturdy_leather/leggings_all_weighted</code> ({{Source|MF_datapack/data/matcha/loot_table/equipment/sturdy_leather/leggings_all_weighted.json|source}}); pools roll 1 time(s).</small>
+{| class="wikitable sortable loot-table"
+! Item !! Stack size !! Chance per roll !! Chance per table !! Notes
+|-
+| {{ItemLink|Sturdy Leather Leggings}} || 1 || 80.0% || 80.0% || 
+|-
+| {{ItemLink|Sturdy Leather Leggings|Sturdy Leather Leggings (Projectile Protection III, Step height 1.5)}} || 1 || 15.0% || 15.0% || 
+|-
+| {{ItemLink|Sturdy Leather Leggings|Sturdy Leather Leggings (Projectile Protection III, Step height 2)}} || 1 || 5.00% || 5.00% || 
+|}</includeonly><noinclude>Generated from the pack source by <code>tools/generate.py</code>. Do not edit.
+[[Category:Generated data]]</noinclude>

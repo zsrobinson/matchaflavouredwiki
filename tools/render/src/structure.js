@@ -218,15 +218,15 @@ async function collectBlocks(job) {
   for (const b of out) byPos.set(b.pos.join(), b)
   const blocks = [...byPos.values()]
   if (job.ground) {
-    const lo = [0, 2].map(i => Math.min(...blocks.map(b => b.pos[i]))), hi = [0, 2].map(i => Math.max(...blocks.map(b => b.pos[i])))
+    const lo = [0, 2].map(i => extent(blocks, i, Math.min)), hi = [0, 2].map(i => extent(blocks, i, Math.max))
     const m = job.ground.margin ?? 4
     for (let x = lo[0] - m; x <= hi[0] + m; x++) for (let z = lo[1] - m; z <= hi[1] + m; z++) {
       const k = [x, job.ground.y ?? 63, z].join()
       if (!byPos.has(k)) blocks.push({ pos: [x, job.ground.y ?? 63, z], name: nsid(job.ground.block), props: {}, nbt: undefined })
     }
   }
-  const lo = [0, 1, 2].map(i => Math.min(...blocks.map(b => b.pos[i])))
-  const hi = [0, 1, 2].map(i => Math.max(...blocks.map(b => b.pos[i])))
+  const lo = [0, 1, 2].map(i => extent(blocks, i, Math.min))
+  const hi = [0, 1, 2].map(i => extent(blocks, i, Math.max))
   for (const b of blocks) b.pos = b.pos.map((v, i) => v - lo[i])
   return { blocks, size: hi.map((v, i) => v - lo[i] + 1) }
 }
@@ -266,4 +266,11 @@ export async function renderStructure(job, canvas) {
   gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT)
   r.drawStructure(view)
   return { size, blocks: blocks.length, unknownBlocks: [...unknown], missingTextures: [...missingTex], ...(window.renderInfo ?? {}) }
+}
+
+// Math.min(...array) overflows the call stack for a large structure (the Abbey has 100k+ blocks)
+function extent(blocks, i, pick) {
+  let v = blocks[0].pos[i]
+  for (const b of blocks) v = pick(v, b.pos[i])
+  return v
 }

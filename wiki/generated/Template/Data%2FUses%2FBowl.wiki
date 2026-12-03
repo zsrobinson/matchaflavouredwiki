@@ -1,10 +1,6 @@
 <includeonly>{| class="wikitable recipe-table mw-collapsible"
 ! Name !! Ingredients !! Recipe
 |-
-| [[Ramen]]
-| [[Bowl]] +<br />[[Glow Berry Mash]] +<br />[[Egg]] or [[Blue Egg]] or [[Brown Egg]] +<br />[[Brown Mushroom]] or [[Raw Porkchop]] +<br />[[Dried Kelp]]
-| {{Crafting|A1=Bowl|B1=Glow Berry Mash|C1=Egg;Blue Egg;Brown Egg|A2=Brown Mushroom;Raw Porkchop|B2=Dried Kelp|Output=Ramen|shapeless=1}}
-|-
 | [[Bokguk]]
 | [[Dried Kelp]] +<br />[[Carrot]] +<br />[[Pufferfish]] +<br />[[Cooked Fish]] or [[Cooked Large Fish]] +<br />[[Braised Mushroom]] +<br />[[Bowl]]
 | {{Crafting|A1=Dried Kelp|B1=Carrot|C1=Pufferfish|A2=Cooked Fish;Cooked Large Fish|B2=Braised Mushroom|C2=Bowl|Output=Bokguk|shapeless=1}}
@@ -37,6 +33,10 @@
 | [[Red Mushroom]] +<br />[[Steak]] +<br />[[Dough]] +<br />[[Milk Bottle]] +<br />[[Bowl]]
 | {{Crafting|A1=Red Mushroom|B1=Steak|C1=Dough|A2=Milk Bottle|B2=Bowl|Output=Toadstool Stroganoff|shapeless=1}}
 |-
+| [[Springy Stroganoff]]
+| {{MCW|Shelf Mushroom}} +<br />[[Steak]] +<br />[[Dough]] +<br />[[Milk Bottle]] +<br />[[Bowl]]
+| {{Crafting|A1=Shelf Mushroom|B1=Steak|C1=Dough|A2=Milk Bottle|B2=Bowl|Output=Springy Stroganoff|shapeless=1}}
+|-
 | [[Stroganoff]]
 | [[Braised Mushroom]] +<br />[[Steak]] +<br />[[Dough]] +<br />[[Milk Bottle]] +<br />[[Bowl]]
 | {{Crafting|A1=Braised Mushroom|B1=Steak|C1=Dough|A2=Milk Bottle|B2=Bowl|Output=Stroganoff|shapeless=1}}
@@ -64,9 +64,5 @@
 | [[Warped Stroganoff]]
 | [[Warped Fungus]] +<br />[[Steak]] +<br />[[Dough]] +<br />[[Milk Bottle]] +<br />[[Bowl]]
 | {{Crafting|A1=Warped Fungus|B1=Steak|C1=Dough|A2=Milk Bottle|B2=Bowl|Output=Warped Stroganoff|shapeless=1}}
-|-
-| [[Rabbit Stew]] <small>(vanilla recipe)</small>
-| [[Baked Potato]] +<br />[[Cooked Flesh]] +<br />[[Bowl]] +<br />[[Carrot]] +<br />{{MCW|Shelf Mushroom}}
-| {{Crafting|A1=Baked Potato|B1=Cooked Flesh|C1=Bowl|A2=Carrot|B2=Shelf Mushroom|Output=Rabbit Stew|shapeless=1}}
 |}</includeonly><noinclude>Generated from the pack source by <code>tools/generate.py</code>. Do not edit.
 [[Category:Generated data]]</noinclude>

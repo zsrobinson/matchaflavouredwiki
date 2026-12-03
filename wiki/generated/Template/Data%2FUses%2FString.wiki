@@ -5,6 +5,14 @@
 | [[String]] +<br />[[Tattered Leather]]
 | {{Crafting|A1=String|A2=Tattered Leather|Output=Bundle}}
 |-
+| [[Scaffolding]]
+| 6 × [[Stick]] +<br />[[String]]
+| {{Crafting|A1=Stick|A2=Stick|A3=Stick|B1=String|C1=Stick|C2=Stick|C3=Stick|Output=Scaffolding,4}}
+|-
+| [[Scaffolding]]
+| 6 × [[Bamboo]] +<br />[[String]]
+| {{Crafting|A1=Bamboo|A2=Bamboo|A3=Bamboo|B1=String|C1=Bamboo|C2=Bamboo|C3=Bamboo|Output=Scaffolding,8}}
+|-
 | {{MCW|Bow}} <small>(vanilla recipe)</small>
 | 3 × [[Stick]] +<br />3 × [[String]]
 | {{Crafting|A2=Stick|B1=Stick|B3=Stick|C1=String|C2=String|C3=String|Output=Bow}}
@@ -29,7 +37,7 @@
 | 2 × [[String]] +<br />2 × <span class="explain" title="Oak Planks, Spruce Planks, Birch Planks, Jungle Planks, Acacia Planks, Dark Oak Planks, Pale Oak Planks, Crimson Planks, Warped Planks, Mangrove Planks, Bamboo Planks, Cherry Planks, Poplar Planks">Any planks</span>
 | {{Crafting|A1=String|A2=Any Planks|B1=String|B2=Any Planks|Output=Loom}}
 |-
-| {{MCW|Scaffolding}} <small>(vanilla recipe)</small>
+| [[Scaffolding]] <small>(vanilla recipe)</small>
 | 6 × [[Bamboo]] +<br />[[String]]
 | {{Crafting|A1=Bamboo|A2=Bamboo|A3=Bamboo|B1=String|C1=Bamboo|C2=Bamboo|C3=Bamboo|Output=Scaffolding,6}}
 |-
