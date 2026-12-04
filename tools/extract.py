@@ -209,12 +209,21 @@ def glyph_text(s):
     return strip_codes(''.join(out))
 
 
+def primitive_text(v):
+    """A number or boolean used as a text component, as the game prints it (Java's toString)."""
+    if isinstance(v, bool):
+        return 'true' if v else 'false'
+    return str(v)
+
+
 def render_text(comp):
     """Render a JSON text component to plain text (glyphs → ⟦name⟧)."""
     if comp is None:
         return ''
     if isinstance(comp, str):
         return glyph_text(comp)
+    if isinstance(comp, (bool, int, float)):
+        return primitive_text(comp)  # 26.3 lets a translation argument be a bare number
     if isinstance(comp, list):
         return ''.join(render_text(c) for c in comp)
     s = ''
@@ -328,7 +337,7 @@ def rich_text(comp, style=None):
                     idx = int(m.group(1)) - 1 if m else n
                     n += 0 if m else 1
                     if idx < len(args):
-                        walk(args[idx] if not isinstance(args[idx], (int, float)) else str(args[idx]), st)
+                        walk(args[idx] if not isinstance(args[idx], (bool, int, float)) else primitive_text(args[idx]), st)
                 elif part:
                     emit(part, st)
         for e in c.get('extra', []):

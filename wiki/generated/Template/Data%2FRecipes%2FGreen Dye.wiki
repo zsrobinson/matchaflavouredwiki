@@ -5,6 +5,10 @@
 | [[Green Dye]]
 | {{MCW|Potion}} +<br />{{MCW|Raw Copper}} +<br />[[Sulfur Chunk]]
 | {{Crafting|A1=Potion|B1=Raw Copper|C1=Sulfur Chunk|Output=Green Dye,2|shapeless=1}}
+|-
+| [[Green Dye]]
+| [[Yellow Dye]] +<br />[[Blue Dye]]
+| {{Crafting|A1=Yellow Dye|B1=Blue Dye|Output=Green Dye,2|shapeless=1}}
 |}
 '''Cooking'''
 {| class="wikitable recipe-table"

@@ -213,20 +213,22 @@ async function collectBlocks(job) {
       place(tpl, procs, 0, [0, 0, 0], job.cut ?? 0)
     }
   }
+  // Math.min(...list) overflows the stack for a whole structure (the Abbey has hundreds of thousands of blocks)
+  const extent = (list, i, pick) => list.reduce((m, b) => pick(m, b.pos[i]), pick === Math.min ? Infinity : -Infinity)
   // later blocks win (stacked templates), then shift to start at 0
   const byPos = new Map()
   for (const b of out) byPos.set(b.pos.join(), b)
   const blocks = [...byPos.values()]
   if (job.ground) {
-    const lo = [0, 2].map(i => Math.min(...blocks.map(b => b.pos[i]))), hi = [0, 2].map(i => Math.max(...blocks.map(b => b.pos[i])))
+    const lo = [0, 2].map(i => extent(blocks, i, Math.min)), hi = [0, 2].map(i => extent(blocks, i, Math.max))
     const m = job.ground.margin ?? 4
     for (let x = lo[0] - m; x <= hi[0] + m; x++) for (let z = lo[1] - m; z <= hi[1] + m; z++) {
       const k = [x, job.ground.y ?? 63, z].join()
       if (!byPos.has(k)) blocks.push({ pos: [x, job.ground.y ?? 63, z], name: nsid(job.ground.block), props: {}, nbt: undefined })
     }
   }
-  const lo = [0, 1, 2].map(i => Math.min(...blocks.map(b => b.pos[i])))
-  const hi = [0, 1, 2].map(i => Math.max(...blocks.map(b => b.pos[i])))
+  const lo = [0, 1, 2].map(i => extent(blocks, i, Math.min))
+  const hi = [0, 1, 2].map(i => extent(blocks, i, Math.max))
   for (const b of blocks) b.pos = b.pos.map((v, i) => v - lo[i])
   return { blocks, size: hi.map((v, i) => v - lo[i] + 1) }
 }

@@ -1,9 +1,13 @@
 <includeonly>{| class="wikitable sortable"
 ! Enchantment !! ID !! Max level !! Slots !! Applies to !! Compared with vanilla
 |-
-| [[Anemos]] || <code>matcha:anemos</code> || 1 || mainhand || Swords, stick and mace || '''New'''
+| [[1]] || <code>matcha:step_height</code> || 1 || legs || Leather leggings || '''New'''
 |-
-| [[Anemos]] (old id) || <code>main:anemos</code> || 1 || mainhand || Swords (not copper or golden) and stick || '''New'''
+| [[1.5]] || <code>matcha:step_height_1_5</code> || 1 || legs || Leather leggings || '''New'''
+|-
+| [[2]] || <code>matcha:step_height_2</code> || 1 || legs || Leather leggings || '''New'''
+|-
+| [[Anemos]] || <code>matcha:anemos</code> || 1 || mainhand || Swords, stick and mace || '''New'''
 |-
 | {{MCW|Aqua Affinity}} || <code>minecraft:aqua_affinity</code> || 1 || head || Helmets and poisonous potato || Changed: anvil cost, supported items
 |-
@@ -38,8 +42,6 @@
 | [[Fortune]] || <code>minecraft:fortune</code> || 1 || mainhand || Axes, pickaxes, shovels and hoes || Changed: anvil cost, max level, incompatibilities
 |-
 | [[Frost Protection]] || <code>matcha:freezing_protection</code> || 3 || armor || Chestplates || '''New'''
-|-
-| [[Frost Protection]] (old id) || <code>main:freezing_protection</code> || 3 || armor || Chestplates || '''New'''
 |-
 | {{MCW|Frost Walker}} || <code>minecraft:frost_walker</code> || 2 || feet || Boots || Changed: anvil cost, effects
 |-
@@ -77,8 +79,6 @@
 |-
 | [[Reach]] || <code>matcha:reach</code> || 3 || chest || Chestplates || '''New'''
 |-
-| [[Reach]] (old id) || <code>main:reach</code> || 3 || chest || Chestplates || '''New'''
-|-
 | {{MCW|Respiration}} || <code>minecraft:respiration</code> || 3 || head || Helmets and poisonous potato || Changed: anvil cost, supported items
 |-
 | [[Riposte]] || <code>matcha:riposte</code> || 3 || hand || Stone swords || '''New'''
@@ -93,7 +93,7 @@
 |-
 | {{MCW|Smite}} || <code>minecraft:smite</code> || 5 || mainhand || Swords, spears, axes and mace || Changed: anvil cost, incompatibilities
 |-
-| {{MCW|Soul Speed}} || <code>minecraft:soul_speed</code> || 3 || feet || Boots || Changed: anvil cost
+| {{MCW|Soul Speed}} || <code>minecraft:soul_speed</code> || 3 || feet || Boots || Changed: anvil cost, effects
 |-
 | {{MCW|Sweeping Edge}} || <code>minecraft:sweeping_edge</code> || 3 || mainhand || Swords || Changed: anvil cost
 |-
@@ -103,15 +103,11 @@
 |-
 | [[Trailblaze]] || <code>matcha:traversal</code> || 3 || feet || Boots || '''New'''
 |-
-| [[Trailblaze]] (old id) || <code>main:traversal</code> || 3 || feet || Boots || '''New'''
-|-
 | [[Unbreaking]] || <code>minecraft:unbreaking</code> || 3 || any || <code>#minecraft:enchantable/durability</code> || Changed: anvil cost
 |-
 | {{MCW|Wind Burst}} || <code>minecraft:wind_burst</code> || 3 || mainhand || Mace || Changed: anvil cost
 |-
 | [[Zephyr]] || <code>matcha:zephyr</code> || 3 || feet || Leather boots || '''New'''
-|-
-| [[Zephyr]] (old id) || <code>main:zephyr</code> || 1 || feet || Boots || '''New'''
 |-
 | {{G|Doom}} [[Doom|3 Doom]] || <code>matcha:adamant_armour</code> || 1 || armor || Helmets, chestplates, leggings, boots and poisonous potato || '''New'''
 |-

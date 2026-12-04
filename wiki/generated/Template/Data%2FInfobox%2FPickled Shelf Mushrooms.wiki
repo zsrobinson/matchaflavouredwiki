@@ -1,0 +1,20 @@
+<includeonly>{{Infobox
+|title={{#if:{{{title|}}}|{{{title}}}|Pickled Shelf Mushrooms}}
+|image={{#if:{{{image|}}}|{{{image}}}|Pickled Shelf Mushrooms.png}}
+|imagesize=160px
+|invimage=Pickled Shelf Mushrooms
+|caption={{{caption|}}}
+|extrarows={{{extrarows|}}}
+|bonus={{{bonus|}}}
+|type={{#if:{{{type|}}}|{{{type}}}|Food}}
+|intrinsics={{{intrinsics|}}}
+|renewable={{{renewable|}}}
+|stackable=Yes (64)
+|heals={{Hp|4}}
+|effects={{EffectLink|Jump Boost}} II (5:00)
+|eat_time=1.6 seconds
+|id=<code>matcha:pickled_shelf_mushrooms</code>
+|base=<code>minecraft:poisonous_potato</code>
+|source={{Source|MF_datapack/data/matcha/recipe/food/crafting/pickled_shelf_mushrooms.json|pickled_shelf_mushrooms.json}}
+}}</includeonly><noinclude>Generated from the pack source by <code>tools/generate.py</code>. Do not edit.
+[[Category:Generated data]]</noinclude>
