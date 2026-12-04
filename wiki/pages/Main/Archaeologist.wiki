@@ -52,14 +52,14 @@ The '''Archaeologist''' is a [[villager]] profession that sells [[explorer maps]
 | {{ItemLink|The Divine Comedy}} || {{ItemLink|Overgrown Abbey Map|link=Explorer maps}} || 40
 |-
 ! rowspan="2" | Expert
-| {{ItemLink|Obol}} || {{ItemLink|Ancient City Map|link=Explorer maps}} || 40
+| {{ItemLink|Obol}} || {{ItemLink|Buried Ancient City Map|link=Explorer maps}} || 40
 |-
 | {{ItemLink|Obol}} || {{ItemLink|Mourner Pottery Sherd}} || 10
 |-
 ! rowspan="4" | Master
 | {{ItemLink|Obol}} || {{ItemLink|Arms Up Pottery Sherd}} || 10
 |-
-| {{ItemLink|Obol}} || {{ItemLink|Woodland Explorer Map|link=Explorer maps}} || 60
+| {{ItemLink|Obol}} || {{ItemLink|Mansion Map|link=Explorer maps}} || 60
 |-
 | {{ItemLink|Clay Fetish}}<br /><small>“Rejoice”</small> || {{ItemLink|Crystal Heart}} || 20
 |-
@@ -90,6 +90,7 @@ Like every villager, an archaeologist that has been traded with will also buy it
 Takes Clay Fetishes.}}
 {{History line|1.12.6-alpha|The maps are built on the separate map items of ''Minecraft'' 26.3, and six of them show their structure's marker instead of a red X. New markers for the papal outpost, shipwreck, trail ruins and abbey.<ref>{{Source|MF_datapack/data/matcha/villager_trade/cartographer/1/mineshaft.json}}</ref>}}
 {{History line|1.12.8-beta|date=October 23, 2026|Five maps now take their names from ''Minecraft'' 26.3 instead of the pack's language file: the Witch Hut Map is the Swamp Hut Map, the Desert Temple Map the Desert Pyramid Map, the Jungle Temple Map the Jungle Pyramid Map, the Warm Ocean Ruin Map the Warm Ocean Ruins Map and the Mansion Map the Woodland Explorer Map.<ref>{{Source|MF_datapack/data/matcha/villager_trade/cartographer/1/witch_hut.json}}</ref><ref>{{Source|MF_datapack/data/matcha/villager_trade/cartographer/5/woodland_mansion.json}}</ref><ref>{{Cite changelog|1.12.8-beta|quote=Some map names will be messed up}}</ref>}}
+{{History line|1.12.10|date=December 2, 2026|The ancient city and woodland mansion maps no longer set a name of their own and show their map items' names: the Ancient City Map is now the Buried Ancient City Map and the Woodland Explorer Map the Mansion Map, as in abandoned camp chests.<ref>{{Source|MF_datapack/data/matcha/villager_trade/cartographer/4/ancient_city.json}}</ref><ref>{{Source|MF_datapack/data/matcha/villager_trade/cartographer/5/woodland_mansion.json}}</ref><ref>{{Cite changelog|1.12.10|quote=Fixed errant incorrect map translation keys}}</ref>}}
 }}
 
 == Trivia ==

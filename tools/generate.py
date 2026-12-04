@@ -143,7 +143,7 @@ INTRINSIC_PAGES = [('warding', 'Warding'), ('adamant_tool', 'Adamant equipment')
                    ('shakudo_weapon', 'Shakudo equipment'), ('shakudo', 'Set bonus#Shakudo regeneration'), ('electrum_tool', 'Fortune'),
                    ('electrum', 'Warding'), ('cleanse', 'Cleanse'), ('max_magic_protection', 'Magic protection'),
                    ('magic_protection', 'Magic protection'), ('conduit_power', 'Conduit Power'), ('fire_proof', 'Fire Resistance'),
-                   ('haste', 'Haste'), ('regeneration', 'Regeneration')]
+                   ('haste', 'Haste'), ('regeneration', 'Regeneration'), ('step_height', 'Sturdy Leather Leggings#Step height')]
 
 
 INTRINSIC_LABELS = {'adamant_tool': 'Auto-smelting', 'adamant_weapon': 'Weakness', 'shakudo_weapon': 'Life steal',
@@ -165,7 +165,7 @@ def intrinsic_text(eid, lvl=None):
             label = INTRINSIC_LABELS.get(key, key.replace('_', ' ').capitalize())
             if maxl > 1 and lvl:
                 label += ' ' + roman(lvl)  # the level is real even when the name is missing
-        elif not re.sub(r'\{\{G\|[^}]*\}\}', '', label).strip(' ()+-:0123456789∞'):
+        elif not re.sub(r'\{\{G\|[^}]*\}\}', '', label).strip(' ()+-:.0123456789∞'):
             label = (label + ' ' + INTRINSIC_LABELS.get(key, page.split('#')[-1])).strip()  # glyph-only: add a readable name
         # glyphs are images, and MediaWiki doesn't allow an image inside a link label: keep them outside
         glyph_part = ''.join(re.findall(r'\{\{G\|[^}]*\}\}', label))
