@@ -1,0 +1,20 @@
+<includeonly>{{Infobox
+|title={{#if:{{{title|}}}|{{{title}}}|Braised Shelf Mushrooms}}
+|image={{#if:{{{image|}}}|{{{image}}}|Braised Shelf Mushrooms.png}}
+|imagesize=160px
+|invimage=Braised Shelf Mushrooms
+|caption={{{caption|}}}
+|extrarows={{{extrarows|}}}
+|bonus={{{bonus|}}}
+|type={{#if:{{{type|}}}|{{{type}}}|Food}}
+|intrinsics={{{intrinsics|}}}
+|renewable={{{renewable|}}}
+|stackable=Yes (64)
+|heals={{Hp|2}}
+|effects={{EffectLink|Jump Boost}} II (0:30)
+|eat_time=0.8 seconds
+|id=<code>matcha:braised_shelf_mushroom</code>
+|base=<code>minecraft:poisonous_potato</code>
+|source={{Source|MF_datapack/data/matcha/recipe/food/campfire/braised_shelf_mushroom.json|braised_shelf_mushroom.json}}
+}}</includeonly><noinclude>Generated from the pack source by <code>tools/generate.py</code>. Do not edit.
+[[Category:Generated data]]</noinclude>

@@ -1,6 +1,10 @@
 <includeonly>{| class="wikitable recipe-table mw-collapsible"
 ! Name !! Ingredients !! Recipe
 |-
+| [[Brown Dye]]
+| [[Orange Dye]] +<br />[[Black Dye]]
+| {{Crafting|A1=Orange Dye|B1=Black Dye|Output=Brown Dye,2|shapeless=1}}
+|-
 | [[Music Disc (C418 - blocks)]]
 | 8 × [[Disc Fragment]] +<br />[[Orange Dye]]
 | {{Crafting|A1=Disc Fragment|A2=Disc Fragment|A3=Disc Fragment|B1=Disc Fragment|B2=Orange Dye|B3=Disc Fragment|C1=Disc Fragment|C2=Disc Fragment|C3=Disc Fragment|Output=Music Disc (C418 - blocks)}}

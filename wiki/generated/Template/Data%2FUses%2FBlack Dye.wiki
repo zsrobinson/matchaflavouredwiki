@@ -1,6 +1,10 @@
 <includeonly>{| class="wikitable recipe-table mw-collapsible"
 ! Name !! Ingredients !! Recipe
 |-
+| [[Brown Dye]]
+| [[Orange Dye]] +<br />[[Black Dye]]
+| {{Crafting|A1=Orange Dye|B1=Black Dye|Output=Brown Dye,2|shapeless=1}}
+|-
 | [[Dark Malachite]]
 | 8 × [[Malachite]] +<br />[[Black Dye]]
 | {{Crafting|A1=Malachite|A2=Malachite|A3=Malachite|B1=Malachite|B2=Black Dye|B3=Malachite|C1=Malachite|C2=Malachite|C3=Malachite|Output=Dark Malachite,8}}

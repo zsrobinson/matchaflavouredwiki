@@ -1,10 +1,6 @@
 <includeonly>{| class="wikitable recipe-table mw-collapsible"
 ! Name !! Ingredients !! Recipe
 |-
-| [[Ramen]]
-| [[Bowl]] +<br />[[Glow Berry Mash]] +<br />[[Egg]] or [[Blue Egg]] or [[Brown Egg]] +<br />[[Brown Mushroom]] or [[Raw Porkchop]] +<br />[[Dried Kelp]]
-| {{Crafting|A1=Bowl|B1=Glow Berry Mash|C1=Egg;Blue Egg;Brown Egg|A2=Brown Mushroom;Raw Porkchop|B2=Dried Kelp|Output=Ramen|shapeless=1}}
-|-
 | [[Braised Mushroom]]
 | [[Brown Mushroom]]
 | {{Cooking|station=Kindling|Input=Brown Mushroom|Output=Braised Mushroom|time=10|note=10 s, 0.35 XP}}
@@ -45,6 +41,10 @@
 | [[Red Mushroom]] +<br />[[Brown Mushroom]] +<br />[[Glass Bottle]]
 | {{Crafting|A1=Red Mushroom|B1=Brown Mushroom|C1=Glass Bottle|Output=Pickled Toadstools|shapeless=1}}
 |-
+| [[Pickled Shelf Mushrooms]]
+| {{MCW|Shelf Mushroom}} +<br />[[Brown Mushroom]] +<br />[[Glass Bottle]]
+| {{Crafting|A1=Shelf Mushroom|B1=Brown Mushroom|C1=Glass Bottle|Output=Pickled Shelf Mushrooms|shapeless=1}}
+|-
 | [[Sun-dried Tomatoes]]
 | [[Tomatoes]] +<br />[[Brown Mushroom]] +<br />[[Glass Bottle]]
 | {{Crafting|A1=Tomatoes|B1=Brown Mushroom|C1=Glass Bottle|Output=Sun-dried Tomatoes|shapeless=1}}
@@ -52,6 +52,10 @@
 | [[Pickled Warped Fungus]]
 | [[Warped Fungus]] +<br />[[Brown Mushroom]] +<br />[[Glass Bottle]]
 | {{Crafting|A1=Warped Fungus|B1=Brown Mushroom|C1=Glass Bottle|Output=Pickled Warped Fungus|shapeless=1}}
+|-
+| [[Shelf Mushroom Kombucha]]
+| {{MCW|Shelf Mushroom}} +<br />[[Sugar]] +<br />[[Brown Mushroom]] +<br />{{MCW|Potion}}
+| {{Crafting|A1=Shelf Mushroom|B1=Sugar|C1=Brown Mushroom|A2=Potion|Output=Shelf Mushroom Kombucha|shapeless=1}}
 |-
 | [[Ramen Stock]]
 | [[Brown Mushroom]] +<br />[[Dried Kelp]] +<br /><span class="explain" title="Egg, Blue Egg, Brown Egg">Any eggs</span> +<br />[[Oil]] +<br />[[Dough]] +<br />[[Raw Porkchop]] or [[Raw Poultry]] or [[Seitan]] +<br />[[Bowl]]

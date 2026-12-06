@@ -217,6 +217,10 @@ def render_text(comp):
         return glyph_text(comp)
     if isinstance(comp, list):
         return ''.join(render_text(c) for c in comp)
+    if isinstance(comp, bool):  # translate arguments may be primitives (`"with": [2]`)
+        return 'true' if comp else 'false'
+    if isinstance(comp, (int, float)):
+        return str(comp)
     s = ''
     if 'text' in comp:
         s += comp['text']

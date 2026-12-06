@@ -1,7 +1,15 @@
 <includeonly>{| class="wikitable recipe-table"
 ! Name !! Ingredients !! Recipe
 |-
-| {{MCW|Scaffolding}} <small>(vanilla recipe)</small>
+| [[Scaffolding]]
+| 6 × [[Stick]] +<br />[[String]]
+| {{Crafting|A1=Stick|A2=Stick|A3=Stick|B1=String|C1=Stick|C2=Stick|C3=Stick|Output=Scaffolding,4}}
+|-
+| [[Scaffolding]]
+| 6 × [[Bamboo]] +<br />[[String]]
+| {{Crafting|A1=Bamboo|A2=Bamboo|A3=Bamboo|B1=String|C1=Bamboo|C2=Bamboo|C3=Bamboo|Output=Scaffolding,8}}
+|-
+| [[Scaffolding]] <small>(vanilla recipe)</small>
 | 6 × [[Bamboo]] +<br />[[String]]
 | {{Crafting|A1=Bamboo|A2=Bamboo|A3=Bamboo|B1=String|C1=Bamboo|C2=Bamboo|C3=Bamboo|Output=Scaffolding,6}}
 |}</includeonly><noinclude>Generated from the pack source by <code>tools/generate.py</code>. Do not edit.

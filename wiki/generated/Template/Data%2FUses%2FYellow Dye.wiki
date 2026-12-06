@@ -1,6 +1,10 @@
 <includeonly>{| class="wikitable recipe-table mw-collapsible"
 ! Name !! Ingredients !! Recipe
 |-
+| [[Green Dye]]
+| [[Yellow Dye]] +<br />[[Blue Dye]]
+| {{Crafting|A1=Yellow Dye|B1=Blue Dye|Output=Green Dye,2|shapeless=1}}
+|-
 | [[Music Disc (C418 - 13)]]
 | 8 × [[Disc Fragment]] +<br />[[Yellow Dye]]
 | {{Crafting|A1=Disc Fragment|A2=Disc Fragment|A3=Disc Fragment|B1=Disc Fragment|B2=Yellow Dye|B3=Disc Fragment|C1=Disc Fragment|C2=Disc Fragment|C3=Disc Fragment|Output=Music Disc (C418 - 13)}}

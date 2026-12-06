@@ -9,10 +9,6 @@
 | 3 × [[Steel Alloy]] +<br />4 × [[Iron Ingot]]
 | {{Crafting|A1=Steel Alloy|A3=Iron Ingot|B1=Steel Alloy|B2=Iron Ingot|B3=Iron Ingot|C1=Steel Alloy|C3=Iron Ingot|Output=Anvil}}
 |-
-| [[Bucket]]
-| 3 × [[Iron Ingot]]
-| {{Crafting|A1=Iron Ingot|B2=Iron Ingot|C1=Iron Ingot|Output=Bucket}}
-|-
 | [[Carbon-Rich Iron]]
 | 4 × [[Iron Ingot]] +<br />[[Block of Coal]]
 | {{Crafting|A1=Iron Ingot|B1=Iron Ingot|C1=Iron Ingot|A2=Iron Ingot|B2=Block of Coal|Output=Carbon-Rich Iron,4|shapeless=1}}
@@ -225,7 +221,7 @@
 | 3 × <span class="explain" title="Oak Planks, Spruce Planks, Birch Planks, Jungle Planks, Acacia Planks, Dark Oak Planks, Pale Oak Planks, Crimson Planks, Warped Planks, Mangrove Planks, Bamboo Planks, Cherry Planks, Poplar Planks">Any planks</span> +<br />4 × [[Cobblestone]] +<br />[[Iron Ingot]] +<br />[[Electric Wire]]
 | —
 |-
-| {{MCW|Saddle}} <small>(vanilla recipe)</small>
+| [[Saddle]] <small>(vanilla recipe)</small>
 | 3 × [[Sturdy Leather]] +<br />[[Iron Ingot]]
 | {{Crafting|A2=Sturdy Leather|B1=Sturdy Leather|B2=Iron Ingot|C2=Sturdy Leather|Output=Saddle}}
 |-
@@ -239,6 +235,6 @@
 |-
 | {{MCW|Tripwire Hook}} <small>(vanilla recipe)</small>
 | [[Iron Ingot]] +<br />[[Stick]] +<br /><span class="explain" title="Oak Planks, Spruce Planks, Birch Planks, Jungle Planks, Acacia Planks, Dark Oak Planks, Pale Oak Planks, Crimson Planks, Warped Planks, Mangrove Planks, Bamboo Planks, Cherry Planks, Poplar Planks">Any planks</span>
-| —
+| {{Crafting|A1=Iron Ingot|A2=Stick|A3=Any Planks|Output=Tripwire Hook,2}}
 |}</includeonly><noinclude>Generated from the pack source by <code>tools/generate.py</code>. Do not edit.
 [[Category:Generated data]]</noinclude>

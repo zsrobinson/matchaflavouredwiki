@@ -1,0 +1,20 @@
+<includeonly>{{Infobox
+|title={{#if:{{{title|}}}|{{{title}}}|Springy Stroganoff}}
+|image={{#if:{{{image|}}}|{{{image}}}|Springy Stroganoff.png}}
+|imagesize=160px
+|invimage=Springy Stroganoff
+|caption={{{caption|}}}
+|extrarows={{{extrarows|}}}
+|bonus={{{bonus|}}}
+|type={{#if:{{{type|}}}|{{{type}}}|Food}}
+|intrinsics={{{intrinsics|}}}
+|renewable={{{renewable|}}}
+|stackable=Yes (64)
+|heals={{Hp|12}}
+|effects={{EffectLink|Jump Boost}} III (10:00)
+|eat_time=1.8 seconds
+|id=<code>matcha:springy_stroganoff</code>
+|base=<code>minecraft:poisonous_potato</code>
+|source={{Source|MF_datapack/data/matcha/recipe/food/crafting/springy_stroganoff.json|springy_stroganoff.json}}
+}}</includeonly><noinclude>Generated from the pack source by <code>tools/generate.py</code>. Do not edit.
+[[Category:Generated data]]</noinclude>
