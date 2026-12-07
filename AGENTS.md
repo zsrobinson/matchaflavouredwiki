@@ -6,6 +6,9 @@ holds what isn't obvious from those: decisions, conventions, and the traps that 
 debugging time.
 
 ## Non-negotiables
+- **The wiki is frozen at 1.12.9** (December 2026), out of respect for the datapack creator's wishes.
+  Don't fetch the pack, run the autopilot or update pages for new releases. The site notice
+  (`MediaWiki:Sitenotice`) says so on every page.
 - **Content lives in git.** Nobody edits through the web; MediaWiki is only a build-time renderer.
   Don't add login, editing or history features to the site. Link to GitHub instead
   (`site/GitLinks.php`: the Talk / Edit / View source / View history tabs and the footer's page record). Talk
