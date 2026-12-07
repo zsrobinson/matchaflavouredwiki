@@ -157,6 +157,14 @@ def releases():
     import os
     from diagrams import SRC
     versions = modrinth_versions()
+    # The wiki is frozen at its current version (AGENTS.md), so the timeline stops there too, as
+    # generate.stable_release() does: releases published after it are left out.
+    cur_file = os.path.join(os.path.dirname(SRC), 'wiki', 'generated', 'Template', 'Data%2FCurrent version.wiki')
+    if os.path.exists(cur_file):
+        cur = re.sub(r'</?includeonly>|<noinclude>.*', '', open(cur_file, encoding='utf-8').read(), flags=re.S).strip()
+        until = max((v['when'] for v in versions if v['num'].split('+')[0] == cur), default=None)
+        if until:
+            versions = [v for v in versions if v['when'] <= until]
     # a version deleted from Modrinth, known only from a later changelog: "<n> was deleted"
     deleted = []
     for f in sorted(os.listdir(os.path.join(SRC, 'changelogs'))):
@@ -179,6 +187,8 @@ def releases():
     for v in versions:
         items.append((X(v['when']), '%s' % re.sub(r'-(alpha|beta)$', '', v['num']), TYPES[v['type']], v))
     for num in deleted:
+        if not any(key(v['num']) > key(num) for v in versions):
+            continue  # deleted after the timeline stops
         before = max((v for v in versions if key(v['num']) < key(num)), key=lambda v: key(v['num']))
         after = min((v for v in versions if key(v['num']) > key(num)), key=lambda v: key(v['num']))
         items.append(((X(before['when']) + X(after['when'])) / 2, '%s deleted' % num, '@muted', (before, after)))
