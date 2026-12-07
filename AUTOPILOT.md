@@ -1,5 +1,9 @@
 # Autopilot: keep the wiki current, unattended
 
+> **Stopped, December 2026.** The wiki is frozen at Matcha Flavoured 1.12.9, out of respect for the
+> datapack creator's wishes. Don't run this procedure, fetch the pack or update pages for new releases.
+> A scheduled run that reads this should stop at once and change nothing.
+
 This file is the complete instruction set for the daily Claude Code routine (a cloud session). Run it
 from the repository root. It must be safe to run every day: when nothing changed upstream it finishes
 in under a minute without touching anything.

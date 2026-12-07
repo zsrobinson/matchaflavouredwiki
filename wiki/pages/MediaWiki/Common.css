@@ -20,6 +20,22 @@
 	box-sizing: border-box;
 }
 .messagebox.spoiler { border-left-color: #B03A2E; }
+
+/* "No longer updated" banner (MediaWiki:Sitenotice): a message box in amber, full width above the title */
+#siteNotice .mfw-frozen.messagebox {
+	width: auto;
+	margin: 0 0 1em;
+	padding: 0.7em 1em;
+	border-left-color: #D08A1E;
+	text-align: left;
+	line-height: 1.5;
+}
+#siteNotice .mfw-frozen a { font-weight: 600; }
+/* Phones: the page tabs sit over the top of the content, so start the banner below them */
+@media screen and (max-width: 720px) {
+	#siteNotice:has(.mfw-frozen) { padding-top: 46px; }
+}
+
 /* Wider than a phone: a block formatting context (as minecraft.wiki's flex .msgbox) with 10% side
    margins, so 80% wide on its own as before, but beside a floated infobox it narrows to the space left
    instead of dropping below the infobox and leaving a gap. (Phones stack the infobox; unchanged.) */
