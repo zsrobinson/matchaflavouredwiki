@@ -246,7 +246,11 @@ class Exporter:
         return 'page'
 
 
-HEAD_EXTRA = '<link rel="stylesheet" href="/_static/site.css">'
+# The script counts page views: anonymous, no cookies, nothing stored in the browser. It is the one
+# file every page loads from another site, and it lists the hostnames it runs on, so a PR preview
+# on workers.dev sends nothing.
+HEAD_EXTRA = ('<link rel="stylesheet" href="/_static/site.css">'
+              '<script async src="https://zsrobinson.com/rabbit.js"></script>')
 THEME_BOOT = ''  # the head script from site/theme-boot.js is already in the page (added by LocalSettings.php)
 
 SITE_JS = r"""// Static replacement for the MediaWiki scripts the wiki uses.

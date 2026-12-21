@@ -271,6 +271,10 @@ the swap mid-way.
   It also replaces legacy Vector's fixed `width=1120` viewport with `device-width`, so phones get the vendored narrow-screen layout.
   Its `site.js` is `Gadget-mfwShell.js`, `Gadget-mfwTooltip.js`, `Gadget-mfwPreview.js`,
   `Gadget-animatedIcons.js` and `Gadget-mfwZoom.js` (plain DOM, no jQuery) plus `SITE_JS`.
+- **Visitor counts:** every page loads `https://zsrobinson.com/rabbit.js` (`HEAD_EXTRA` in `export_static.py`),
+  the only file that comes from another site. Its settings live in that file, in the maintainer's portfolio
+  repository: page views only here, and only on `matchaflavou.red`, so previews and local builds send
+  nothing. About's "Visitor counts" section says what is recorded; change the two together.
 - **Search** matches titles first, then Pagefind's full text. Pagefind alone ranked "fishing" below Tropical
   Fish (it stems "fishing" to "fish" and favours short pages), had no typos or redirects, and let category
   pages crowd results. So:
